@@ -1,0 +1,25 @@
+# Changelog
+
+<!--
+Telegram: end each version's section with a hidden block for the StillCraft chat. Start it with a
+line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is fixed), no markdown,
+then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
+-->
+
+## [1.0.0] - 2026-12-03
+
+First release.
+
+- Your steps lead a runaway out of hell – down through the nine circles, past Lucifer, up the mountain of Purgatory and into Paradise. About 2.7 million steps, half a year at 15,000 a day. The runaway is a man or a woman, your choice.
+- A daily lesson that follows how you walk pays a branch; twice the lesson pays a branch with a leaf.
+- 31 guardians with trials (a long day, a run of days, a walk at dawn or late in the evening, a full week); hell's guardians take bribes, Purgatory's don't.
+- 189 pages of the story with manuscript miniatures; at the start you choose what you were sent down for, and that line is read out at the very end.
+- 60 drolleries in the margins, indulgences that forgive a missed day, a «Wanted» poster that grows more accurate, seven P's in Purgatory, a chronicle.
+- Postcards to share: the day, the poster, a charter for a guardian passed, the margins.
+- The phone's step counter, in the background too; watches and bands through Health Connect. Backup to a file, no internet. All art drawn with Codex. English and Russian.
+
+<!-- tg
+Новое приложение – «Хождение по мукам». Шагомер в духе средневековых рукописей: твои шаги выводят беглеца из ада вниз, через Чистилище в рай.
+За выполненный урок платят веткой. Стражей на выходе из кругов проходят испытанием или подкупают ветками.
+По дороге открываются 189 страниц истории с миниатюрами и 60 дролери на полях. Весь путь – около полугода при 15 000 шагов в день.
+-->

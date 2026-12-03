@@ -1,0 +1,765 @@
+{
+  "stages": [
+    {
+      "id": "s1",
+      "scenes": [
+        {
+          "at": 0.0,
+          "title": {
+            "ru": "Как камень в воду",
+            "en": "Like a Stone into Water"
+          },
+          "text": {
+            "ru": "Свет поднял {беглеца|беглянку} из Земного рая так легко, будто {тот|та} ничего не {весил|весила}, и опустил в Луну. {Беглец|Беглянка} {вошёл|вошла} в неё, как камень в воду, только без всплеска и {сухим|сухой}. Вокруг всё было бледное, жемчужное, а лица душ проступали, как отражения в начищенном блюде. {Беглец|Беглянка} по привычке {прижал|прижала} к груди свои ветки и {стал|стала} ждать, кто первым спросит бумаги. Никто не спросил. Зато на столбе неподалёку висело что-то очень знакомое.",
+            "en": "The light lifted the runaway out of the Earthly Paradise as if {he|she} weighed nothing and set {him|her} down in the Moon. {He|She} went into it like a stone into water, only without a splash, and stayed dry. Everything around was pale and pearly, and the faces of the souls showed faintly, like reflections in a polished dish. Out of habit {he|she} clutched {his|her} branches to {his|her} chest and waited for someone to ask for {his|her} papers. Nobody did. But on a post nearby hung something very familiar."
+          }
+        },
+        {
+          "at": 0.15,
+          "title": {
+            "ru": "{Лучший работник|Лучшая работница} месяца",
+            "en": "Employee of the Month"
+          },
+          "text": {
+            "ru": "На столбе висел тот самый розыскной лист из Коцита, с портретом, наконец-то похожим. Только сверху вместо «Разыскивается» было выведено золотом: «{Лучший работник|Лучшая работница} месяца». Строчку «Награда – 3 ветки» аккуратно зачеркнули и надписали: «Благодарность». {Беглец|Беглянка} долго {искал|искала} подвох – в буквах, в рамке, за столбом. Бледная душа рядом виновато сказала, что рамку не успели позолотить до конца, и попросила не сердиться.",
+            "en": "On the post hung the very wanted poster from Cocytus, with the portrait that finally looked like {him|her}. Only at the top, instead of “Wanted”, someone had lettered in gold: “Employee of the Month”. The line “Reward – 3 branches” had been neatly crossed out and replaced with “Gratitude”. The runaway spent a long time looking for the catch – in the letters, in the frame, behind the post. A pale soul beside {him|her} said apologetically that they hadn't quite finished gilding the frame, and asked {him|her} not to mind."
+          }
+        },
+        {
+          "at": 0.3,
+          "title": {
+            "ru": "Простите, не доделали",
+            "en": "Sorry, Not Quite Finished"
+          },
+          "text": {
+            "ru": "На Луне всё было чуть-чуть не доделано: колокол без языка, лестница, обрывающаяся на середине, скамья на двух ножках, прислонённая к стене. Здесь живут души, которые когда-то дали обет и не сдержали – не по своей вине, а потому что жизнь распорядилась иначе. Каждая при встрече вежливо извинялась за что-нибудь неоконченное, а потом сияла так, будто ничего лучше и быть не может. Одна предложила {беглецу|беглянке} присесть на скамью и тут же спохватилась.",
+            "en": "On the Moon everything was a little unfinished: a bell without a clapper, a staircase that stopped halfway, a bench on two legs propped against a wall. Here dwell the souls who once made a vow and did not keep it – not through their own fault, but because life had other plans. Each one, on meeting {him|her}, politely apologised for something left undone, and then shone as if nothing could be better. One invited the runaway to sit on the bench, and then caught herself."
+          }
+        },
+        {
+          "at": 0.45,
+          "title": {
+            "ru": "Чаевые",
+            "en": "The Tip"
+          },
+          "text": {
+            "ru": "Душа, показавшая {беглецу|беглянке} дорогу к краю Луны, отказалась от всего: от поклона, от спасибо и даже от того, чтобы её проводили обратно. Тогда {беглец|беглянка}, как {делал|делала} всю дорогу, {протянул|протянула} ей ветку. Душа взяла её двумя руками, долго разглядывала и не могла понять, что с ней делать. Потом рассмеялась – тихо, как колокол, у которого всё-таки нашёлся язык, – и поставила ветку в вазу. Ваза, разумеется, была вылеплена только до половины. {Беглец|Беглянка} {насторожился|насторожилась}: в аду за смех полагался штраф.",
+            "en": "The soul who had shown the runaway the way to the edge of the Moon refused everything: a bow, a thank-you, even being walked back. So the runaway did what {he|she} had done the whole way – {he|she} held out a branch. She took it in both hands, studied it for a long while and could not think what to do with it. Then she laughed – softly, like a bell that had found its clapper after all – and put the branch in a vase. The vase, of course, had only been made up to halfway. The runaway tensed: in hell, laughter came with a fine."
+          }
+        },
+        {
+          "at": 0.6,
+          "title": {
+            "ru": "Нижний этаж",
+            "en": "The Ground Floor"
+          },
+          "text": {
+            "ru": "Штрафа не было. {Беглец|Беглянка} {осмелел|осмелела} и {спросил|спросила} у той же души, не обидно ли ей жить на самой нижней сфере, ближе всех к Земле. Душа удивилась вопросу. «Здесь все довольны, – сказала она. – Довольство не делят по этажам. Как воду: и ведро полное, и кружка полная». {Беглец|Беглянка} {кивнул|кивнула}, как кивают на рынке, когда не верят, но спорить лень. А ночью – вернее, когда бледный свет немного притих – всё {думал|думала} про ведро и про кружку.",
+            "en": "There was no fine. Emboldened, the runaway asked the same soul whether she minded living on the lowest sphere, nearest the Earth. The question surprised her. “Everyone here is content,” she said. “Contentment isn't divided by floors. It's like water: a full bucket is full, and so is a full cup.” The runaway nodded the way people nod at a market when they don't believe you but can't be bothered to argue. But that night – or rather, when the pale light dimmed a little – {he|she} kept thinking about the bucket and the cup."
+          }
+        },
+        {
+          "at": 0.8,
+          "title": {
+            "ru": "Недосказанное прощание",
+            "en": "An Unfinished Farewell"
+          },
+          "text": {
+            "ru": "Когда {беглец|беглянка} {собрался|собралась} дальше, проводить {его|её} вышла вся Луна. Одна душа начала: «Счастливого…» – и задумалась, будто забыла, чем это кончается. Другая принесла {ему|ей} в дорогу пирог, испечённый ровно наполовину. {Беглец|Беглянка} {взял|взяла} полпирога, {поклонился|поклонилась} и вдруг {понял|поняла}, что впервые уходит откуда-то не украдкой. Сверху, с края неба, донёсся звук, похожий на трубу.",
+            "en": "When the runaway made ready to move on, the whole Moon came out to see {him|her} off. One soul began, “Have a safe…” and paused, as if she had forgotten how it ended. Another brought {him|her} a pie for the road, baked exactly halfway. The runaway took the half-pie, bowed, and suddenly realised that for the first time in {his|her} life {he|she} was leaving a place without sneaking out. From above, from the edge of the sky, came a sound like a trumpet."
+          }
+        }
+      ],
+      "gate": {
+        "ru": "{Беглец|Беглянка} {шагнул|шагнула} с края Луны, как с низкого крыльца, и никто ничего у {него|неё} не проверил. Позади ещё долго махали недошитыми платками. Кто-то крикнул: «Доброго!» – и все согласились, что этого вполне достаточно.",
+        "en": "The runaway stepped off the edge of the Moon as off a low porch, and nobody checked anything. Behind {him|her} they went on waving half-hemmed handkerchiefs for a long time. Someone called out, “Safe!” – and everyone agreed that this was quite enough."
+      }
+    },
+    {
+      "id": "s2",
+      "scenes": [
+        {
+          "at": 0.0,
+          "title": {
+            "ru": "Вот кто прибавит нам любви",
+            "en": "One Who Will Increase Our Love"
+          },
+          "text": {
+            "ru": "Меркурий сиял, как начищенная пряжка. Едва {беглец|беглянка} {ступил|ступила} на него, отовсюду слетелись огоньки – больше тысячи, как рыбы в пруду к брошенной крошке. «Вот кто прибавит нам любви!» – воскликнули они хором, и каждый от радости засиял чуть ярче соседа. {Беглец|Беглянка} на всякий случай {спрятал|спрятала} ветки за спину. Огоньки тем временем начали выстраиваться в очередь.",
+            "en": "Mercury gleamed like a polished buckle. The moment the runaway set foot on it, lights came flocking from everywhere – more than a thousand, like fish in a pond rushing at a crumb. “Here is one who will increase our love!” they cried in chorus, and each, out of joy, shone a little brighter than its neighbour. Just in case, the runaway hid {his|her} branches behind {his|her} back. Meanwhile, the lights began forming a queue."
+          }
+        },
+        {
+          "at": 0.15,
+          "title": {
+            "ru": "Очередь рассказчиков",
+            "en": "A Queue of Storytellers"
+          },
+          "text": {
+            "ru": "Здесь живут те, кто при жизни делал добро, но немножко ради славы. Теперь каждый хотел рассказать {беглецу|беглянке} о своих делах, и, чтобы никого не обидеть, завели порядок: на каждого – одни песочные часы. Один строил мосты, другой писал законы, третий выкопал колодец и до сих пор помнил его глубину в локтях. Песок сыпался, а огоньки вспыхивали на самых удачных местах. Следующим в очереди был самый тусклый огонёк, и он почему-то волновался.",
+            "en": "Here dwell those who did good in life, but a little for the sake of glory. Now each wanted to tell the runaway about his deeds, and so as not to offend anyone, an order was set: one hourglass per soul. One had built bridges, another had written laws, a third had dug a well and still remembered its depth in cubits. The sand ran, and the lights flared at the best bits. Next in the queue was the dimmest light of all, and for some reason it was nervous."
+          }
+        },
+        {
+          "at": 0.3,
+          "title": {
+            "ru": "Самый скромный",
+            "en": "The Most Modest"
+          },
+          "text": {
+            "ru": "Тусклый огонёк откашлялся и сообщил, что он самый скромный на всём Меркурии. В доказательство он развернул грамоту с печатью: «Выдана за скромность». Остальные огоньки дружно подтвердили, что это правда, они сами её подписывали. {Беглец|Беглянка} {спросил|спросила}, не тяжело ли быть самым скромным у всех на виду. Огонёк подумал, потускнел ещё сильнее и признался, что работает над этим. Тут {беглеца|беглянку} позвали к доске почёта.",
+            "en": "The dim light cleared its throat and announced that it was the most modest soul on all of Mercury. As proof it unrolled a certificate with a seal: “Awarded for modesty.” The other lights all confirmed this was true – they had signed it themselves. The runaway asked whether it was hard, being the most modest in front of everyone. The light thought about it, dimmed even further, and admitted it was working on that. Just then someone called the runaway over to the board of honour."
+          }
+        },
+        {
+          "at": 0.45,
+          "title": {
+            "ru": "Доска почёта",
+            "en": "The Board of Honour"
+          },
+          "text": {
+            "ru": "{Его|Её} портрет висел здесь на самом видном месте, и кто-то уже успел обвести «{Лучшего работника|Лучшую работницу} месяца» лавровым венком. Огоньки попросили {беглеца|беглянку} расписаться под портретом. {Беглец|Беглянка} {расписывался|расписывалась} прежде только под протоколами, рука у {него|неё} дрогнула, и вышла клякса. Огоньки долго её разглядывали и решили, что это самая честная подпись на доске. {Беглец|Беглянка} {ждал|ждала}, когда выяснится, во что {ему|ей} это обойдётся.",
+            "en": "{His|Her} portrait hung here in the most prominent spot, and someone had already circled “Employee of the Month” with a laurel wreath. The lights asked the runaway to sign beneath the portrait. Until then {he|she} had only ever signed charge sheets; {his|her} hand shook, and {he|she} made a blot. The lights studied it for a long time and decided it was the most honest signature on the board. The runaway waited to find out what this was going to cost {him|her}."
+          }
+        },
+        {
+          "at": 0.6,
+          "title": {
+            "ru": "На видном месте",
+            "en": "Somewhere Prominent"
+          },
+          "text": {
+            "ru": "Ничего это {ему|ей} не стоило. Тогда {беглец|беглянка} {решил|решила} отблагодарить того, кто строил мосты, и {протянул|протянула} ему ветку. Огонёк вспыхнул так, что на миг стал виден весь Меркурий. «Это мне? – спросил он. – А можно я повешу её на видном месте? С подписью „Подарено {беглецом|беглянкой}“?» Соседи было позавидовали, тут же устыдились зависти, а потом все вместе рассмеялись. {Беглец|Беглянка} {пересчитал|пересчитала} ветки: их стало на одну меньше, а {ему|ей} почему-то стало легче.",
+            "en": "It cost {him|her} nothing. So the runaway decided to thank the bridge-builder and held out a branch. The light flared so brightly that for a moment all of Mercury was visible. “For me?” it asked. “May I hang it somewhere prominent? With a label: ‘A gift from the runaway’?” The neighbours began to envy it, at once felt ashamed of their envy, and then everyone laughed together. The runaway counted {his|her} branches: there was one fewer, and somehow {he|she} felt lighter."
+          }
+        },
+        {
+          "at": 0.8,
+          "title": {
+            "ru": "Без фанфар",
+            "en": "Without Fanfare"
+          },
+          "text": {
+            "ru": "Проводы на Меркурии готовили с трубами, знамёнами и речью на три песочных часа. Потом кто-то тихо заметил, что это, пожалуй, нескромно. Всё отменили и стали готовить проводы без фанфар – с тем же размахом. {Беглец|Беглянка} целый день {смотрел|смотрела}, как тысяча огоньков старательно репетирует тишину. А сверху тянуло теплом, как от печки, и слышалась музыка.",
+            "en": "On Mercury they prepared a farewell with trumpets, banners and a speech lasting three hourglasses. Then someone quietly remarked that this might be a little immodest. Everything was cancelled, and they began preparing a farewell without fanfare – on the same grand scale. All day the runaway watched a thousand lights diligently rehearsing silence. And from above came warmth, as from a stove, and the sound of music."
+          }
+        }
+      ],
+      "gate": {
+        "ru": "Огоньки выстроились вдоль края Меркурия и поклонились {беглецу|беглянке} по старшинству; на это ушло немало времени. Самый скромный кланялся последним и очень старался не выделяться. {Беглец|Беглянка} {поклонился|поклонилась} всем разом и {шагнул|шагнула} в тёплый свет.",
+        "en": "The lights lined up along the edge of Mercury and bowed to the runaway in order of seniority; this took some time. The most modest bowed last and tried very hard not to stand out. The runaway bowed to all of them at once and stepped into the warm light."
+      }
+    },
+    {
+      "id": "s3",
+      "scenes": [
+        {
+          "at": 0.0,
+          "title": {
+            "ru": "Тёплый бок",
+            "en": "The Warm Side of the Stove"
+          },
+          "text": {
+            "ru": "Венера встретила {беглеца|беглянку} теплом, как бок печки после долгой дороги по морозу. Души здесь кружились в хороводах, кто быстрее, кто медленнее, словно искры над костром, и все пели. Это были те, кто при жизни много любил – иногда не того и не так, но здесь об этом никто не вспоминал. {Беглец|Беглянка} впервые за весь путь {перестал|перестала} ёжиться. Где-то рядом настраивали лютню, и настраивали, судя по всему, уже лет триста.",
+            "en": "Venus met the runaway with warmth, like the side of a stove after a long walk through frost. The souls here whirled in round dances, some faster, some slower, like sparks above a fire, and all of them sang. These were the ones who had loved much in life – sometimes the wrong person, or in the wrong way, but here nobody brought that up. For the first time on the whole journey the runaway stopped hunching {his|her} shoulders. Somewhere nearby a lute was being tuned, and by the sound of it, it had been tuned for about three hundred years."
+          }
+        },
+        {
+          "at": 0.15,
+          "title": {
+            "ru": "Репетиция",
+            "en": "Rehearsal"
+          },
+          "text": {
+            "ru": "Лютню настраивали для хора. Хор пел «Осанну», и пел так, что у {беглеца|беглянки} защипало в носу. Но на одной ноте ангел-регент поднял руку, и все замолчали. «Ещё раз, – сказал он с улыбкой. – С „О“». Хор радостно начал сначала: здесь не торопятся, потому что всё успевают. Тут регент обернулся и внимательно посмотрел на {беглеца|беглянку}.",
+            "en": "The lute was being tuned for the choir. The choir sang “Hosanna”, and sang it so that the runaway's nose began to sting. But on a certain note the choirmaster angel raised his hand, and everyone fell silent. “Once more,” he said with a smile. “From the ‘O’.” The choir happily started again: nobody hurries here, because there is time for everything. Then the choirmaster turned round and looked closely at the runaway."
+          }
+        },
+        {
+          "at": 0.3,
+          "title": {
+            "ru": "Пауза",
+            "en": "The Rest"
+          },
+          "text": {
+            "ru": "{Беглеца|Беглянку} позвали в хор. {Он|Она} {хотел|хотела} было согласиться, но что-то внутри твёрдо сказало: не надо. Что именно, {он|она} не {помнил|помнила}: Лета смыла почти всё, а это чувство почему-то осталось, как заноза. Регент не стал настаивать и поставил {его|её} с краю – держать паузы. «Хорошо держишь, – похвалил он после репетиции. – Редкий дар». {Беглец|Беглянка} так и не {понял|поняла}, смеются над {ним|ней} или нет.",
+            "en": "The runaway was invited to join the choir. {He|She} was about to agree, but something inside {him|her} said firmly: better not. What exactly, {he|she} couldn't remember – Lethe had washed away almost everything, but this feeling had stayed, like a splinter. The choirmaster didn't insist and placed {him|her} at the end of the row – to hold the rests. “You hold them well,” he said after rehearsal. “A rare gift.” The runaway never worked out whether {he|she} was being laughed at."
+          }
+        },
+        {
+          "at": 0.45,
+          "title": {
+            "ru": "Письмо дошло",
+            "en": "The Letter Arrived"
+          },
+          "text": {
+            "ru": "К {беглецу|беглянке} подлетела душа с письмом в руках. «Помнишь Вихрь? – спросила она. – Ты там {ловил|ловила} шапки и письма, которые уносил ветер». {Беглец|Беглянка} {помнил|помнила}: {ловил|ловила} за ветку, по три в час. «Одно из них было моё, – сказала душа. – Оно всё-таки дошло». Она не стала говорить, кому было письмо, {беглец|беглянка} не {стал|стала} спрашивать, и они долго стояли рядом и молчали. Потом её позвали танцевать – и {его|беглянку} тоже.",
+            "en": "A soul flew up to the runaway with a letter in her hands. “Do you remember the Whirlwind?” she asked. “You used to catch the hats and letters the wind carried off.” The runaway remembered: {he|she} had caught them for a branch, three an hour. “One of them was mine,” said the soul. “It arrived after all.” She didn't say whom the letter had been for, the runaway didn't ask, and they stood side by side in silence for a long time. Then someone called her to dance – and {him|the runaway} too."
+          }
+        },
+        {
+          "at": 0.6,
+          "title": {
+            "ru": "Ветка в венке",
+            "en": "A Branch in a Wreath"
+          },
+          "text": {
+            "ru": "В хороводе {беглец|беглянка} {сбивался|сбивалась}, {наступал|наступала} на чужие ноги и {извинялся|извинялась} – на Венере над этим только смеялись. Музыканту, который терпеливо подыгрывал {ему|ей}, {он|она} {протянул|протянула} ветку. Музыкант повертел её, подумал, вплёл в венок и надел венок {беглецу|беглянке} на голову. Вышло, что {беглец|беглянка} {отдал|отдала} ветку и {сам|сама} же её {получил|получила}. На Венере это называется не убытком, а взаимностью. К вечеру о {нём|ней} уже сложили песню.",
+            "en": "In the round dance the runaway kept losing the step, treading on feet and apologising – on Venus they only laughed at that. To the musician who patiently played along for {him|her} {he|she} held out a branch. The musician turned it over, thought, wove it into a wreath and placed the wreath on the runaway's head. So the runaway gave away a branch and got it straight back. On Venus this is not called a loss, it is called reciprocity. By evening someone had already made up a song about {him|her}."
+          }
+        },
+        {
+          "at": 0.8,
+          "title": {
+            "ru": "Песня про {беглеца|беглянку}",
+            "en": "The Runaway's Song"
+          },
+          "text": {
+            "ru": "Песня была короткая, в одну строку: «{Шёл-шёл и пришёл|Шла-шла и пришла}». Её пели на шесть голосов, потом на двенадцать, потом всей Венерой. {Беглец|Беглянка} {слушал|слушала} и {думал|думала}, что про {него|неё} никогда ничего не пели, разве что бесы бранились вслед. {Сам он|Сама она} не {подпевал|подпевала} – на всякий случай. А впереди разгорался свет, такой яркий, что в нём уже не было цвета.",
+            "en": "The song was short, a single line: “{He|She} walked and walked and got here.” It was sung in six voices, then twelve, then by all of Venus. The runaway listened and thought that no one had ever sung about {him|her} before, unless you count the demons cursing after {him|her}. {He|She} didn't join in {himself|herself} – just in case. And ahead a light was kindling, so bright there was no colour left in it."
+          }
+        }
+      ],
+      "gate": {
+        "ru": "Венок {беглец|беглянка} снимать не {стал|стала}, и ветка в нём покачивалась на каждом шагу. Хор допел «Осанну» до той самой ноты, регент поднял руку – и все рассмеялись. Под этот смех {беглец|беглянка} и {ушёл|ушла} к Солнцу.",
+        "en": "The runaway didn't take the wreath off, and the branch in it bobbed with every step. The choir sang “Hosanna” up to that very note, the choirmaster raised his hand – and everyone burst out laughing. It was to that laughter that the runaway went on to the Sun."
+      }
+    },
+    {
+      "id": "s4",
+      "scenes": [
+        {
+          "at": 0.0,
+          "title": {
+            "ru": "Ярче Солнца",
+            "en": "Brighter than the Sun"
+          },
+          "text": {
+            "ru": "На Солнце {беглец|беглянка} сначала {зажмурился|зажмурилась}, а потом {понял|поняла}, что смотреть можно. Души здесь были ярче самого Солнца и различались не цветом, а светом – как в темноте различают голоса. Это были мудрецы: те, кто при жизни много думал и, что реже, додумывал до конца. Двенадцать огней подлетели к {беглецу|беглянке} и встали вокруг {него|неё} кольцом. И замерли, как плясуны, которые ждут, когда заиграет музыка.",
+            "en": "On the Sun the runaway screwed {his|her} eyes shut at first, and then realised {he|she} could look. The souls here were brighter than the Sun itself and could be told apart not by colour but by light – the way you tell voices apart in the dark. These were the wise: those who had thought a great deal in life and, more rarely, thought things through to the end. Twelve lights flew up to the runaway and stood round {him|her} in a ring. And froze, like dancers waiting for the music to start."
+          }
+        },
+        {
+          "at": 0.15,
+          "title": {
+            "ru": "Хоровод двенадцати",
+            "en": "The Ring of Twelve"
+          },
+          "text": {
+            "ru": "Заиграла музыка, и двенадцать огней пошли вокруг {беглеца|беглянки} хороводом. Потом один из них остановился и стал представлять остальных – начал не с себя, а с соседа справа и хвалил его так, что тот смутился. Сосед, придя в себя, похвалил в ответ, и так по кругу. Знакомство шло долго, потому что никто не соглашался, что похвалил другого достаточно. Когда круг дошёл до {беглеца|беглянки}, оказалось, что {ему|ей} тоже есть что показать.",
+            "en": "The music began, and the twelve lights circled the runaway in a round dance. Then one of them stopped and began introducing the others – not himself but his neighbour on the right, whom he praised until the neighbour was embarrassed. The neighbour, once recovered, praised him back, and so on round the ring. The introductions took a long time, because nobody would agree he had praised the other enough. When the ring came round to the runaway, it turned out {he|she} had something to show as well."
+          }
+        },
+        {
+          "at": 0.3,
+          "title": {
+            "ru": "Карта на обороте",
+            "en": "The Map on the Back"
+          },
+          "text": {
+            "ru": "{Беглец|Беглянка} {достал|достала} из-за пазухи карту кругов ада, которую {ему|ей} когда-то нарисовал философ в Лимбе на обороте трактата. Мудрецы вежливо посмотрели на карту, потом перевернули лист и зачитались трактатом. «А где же продолжение?» – огорчился один. Другой сказал, что в третьей главе автор был совершенно прав, и попросил при случае ему это передать. {Беглец|Беглянка} {пообещал|пообещала}, хотя и не {знал|знала}, представится ли такой случай.",
+            "en": "The runaway pulled from inside {his|her} shirt the map of the circles of hell that a philosopher in Limbo had once drawn for {him|her} on the back of a treatise. The wise ones looked at the map politely, then turned the sheet over and became absorbed in the treatise. “But where is the rest?” one lamented. Another said that in the third chapter the author had been absolutely right, and asked the runaway to tell him so if {he|she} ever got the chance. The runaway promised, though {he|she} didn't know whether such a chance would come."
+          }
+        },
+        {
+          "at": 0.45,
+          "title": {
+            "ru": "Второй круг",
+            "en": "The Second Ring"
+          },
+          "text": {
+            "ru": "Вокруг первого хоровода встал второй, тоже из двенадцати, – как двойная радуга после дождя. Круги пошли в разные стороны, и песня одного точно отвечала песне другого. У {беглеца|беглянки} закружилась голова, и {он|она} {вцепился|вцепилась} в ветки. «Стой спокойно, – посоветовал кто-то. – Пусть вертится мир, тебе не впервой». {Беглец|Беглянка} {вспомнил|вспомнила} шерсть Люцифера, где низ стал верхом, и правда {успокоился|успокоилась}. Тут мудрецы затеяли учёный разговор.",
+            "en": "Around the first ring a second one formed, also of twelve – like a double rainbow after rain. The rings turned in opposite directions, and the song of one answered the song of the other exactly. The runaway's head spun, and {he|she} clutched {his|her} branches. “Stand still,” someone advised. “Let the world turn – you've seen that before.” The runaway remembered Lucifer's fur, where down became up, and {he|she} did indeed calm down. Then the wise ones began a learned discussion."
+          }
+        },
+        {
+          "at": 0.6,
+          "title": {
+            "ru": "Спор без спора",
+            "en": "An Argument without Arguing"
+          },
+          "text": {
+            "ru": "Мудрецы разбирали какой-то трудный вопрос, и {беглец|беглянка} {приготовился|приготовилась} к шуму, как у еретиков в Дите, которые спорили даже лёжа в гробницах. Но здесь каждый, договорив, говорил другому: «Нет, вы сказали лучше». Так продолжалось, пока все не сошлись. Тогда {беглец|беглянка} {набрался|набралась} смелости и {спросил|спросила}, за что {ему|ей} всё это. Мудрецы переглянулись и ответили, что вопрос хороший и пригодится {ему|ей} выше.",
+            "en": "The wise ones were working through some difficult question, and the runaway braced {himself|herself} for noise, like the heretics in Dis who argued even lying in their tombs. But here each one, having finished speaking, said to the other, “No, you put it better.” This went on until everyone agreed. Then the runaway plucked up {his|her} courage and asked what {he|she} had done to deserve all this. The wise ones exchanged glances and replied that it was a good question and would come in handy higher up."
+          }
+        },
+        {
+          "at": 0.8,
+          "title": {
+            "ru": "Трактат о ветке",
+            "en": "A Treatise on the Branch"
+          },
+          "text": {
+            "ru": "На прощание {беглец|беглянка} {протянул|протянула} ветку тому мудрецу, что дольше всех хвалил соседей. Мудрец взял её, пересчитал листья, повертел на свету и в одно мгновение написал о ней трактат. Трактат назывался «О ветке» и состоял из одной фразы: «Отдана от чистого сердца, а потому стоит больше, чем весит». Остальные одиннадцать сказали, что лучше не напишешь. {Беглец|Беглянка} впервые {подумал|подумала}, что ветка, может быть, вовсе не про деньги.",
+            "en": "In farewell the runaway held out a branch to the wise one who had praised his neighbours the longest. The wise one took it, counted its leaves, turned it in the light and in a single instant wrote a treatise on it. The treatise was called “On the Branch” and consisted of one sentence: “Given from a pure heart, and therefore worth more than it weighs.” The other eleven said it could not be put better. For the first time the runaway thought that perhaps a branch was not about money at all."
+          }
+        }
+      ],
+      "gate": {
+        "ru": "Два хоровода разомкнулись, как ворота, и {беглец|беглянка} {прошёл|прошла} между ними. Мудрецы не прощались, а продолжали петь: им казалось, что так прощаться правильнее. Свет вокруг стал красным, как угли.",
+        "en": "The two rings opened like a gate, and the runaway passed between them. The wise ones didn't say goodbye; they went on singing – they felt this was the more proper way to say goodbye. The light around {him|her} turned red, like embers."
+      }
+    },
+    {
+      "id": "s5",
+      "scenes": [
+        {
+          "at": 0.0,
+          "title": {
+            "ru": "Крест из огней",
+            "en": "A Cross of Lights"
+          },
+          "text": {
+            "ru": "Марс горел красным, и по красному был выложен огромный крест из огней. Огни бегали по нему вверх и вниз, из конца в конец, как искры по фитилю, и ни разу не столкнулись. Это были воины – те, кто бился за правое дело и за него же лёг. {Беглец|Беглянка} по привычке {пригнулся|пригнулась}, как {пригибался|пригибалась} всю дорогу при виде любого строя. Одна искра сорвалась с правого плеча креста и побежала прямо к {нему|ней}.",
+            "en": "Mars burned red, and against the red stood a vast cross made of lights. The lights ran up and down it, from end to end, like sparks along a fuse, and never once collided. These were the warriors – those who fought for a just cause and fell for it. Out of habit the runaway ducked, as {he|she} had ducked all the way at the sight of any formation. A spark broke away from the right arm of the cross and ran straight towards {him|her}."
+          }
+        },
+        {
+          "at": 0.15,
+          "title": {
+            "ru": "Земляк",
+            "en": "A Man from Home"
+          },
+          "text": {
+            "ru": "Искра оказалась старым воином. Он спросил {беглеца|беглянку}, откуда {тот|та} родом, и, услышав ответ, просиял: он сам из тех мест, только веков на шесть раньше. Воин помнил реку, мельницу и козу, которая паслась у мельницы. «Тоже бодалась?» – {спросил|спросила} {беглец|беглянка}. «Ещё как», – вздохнул воин и долго ворчал, что в его время в деревне воровали только яблоки, и то по праздникам. Тут на кресте протрубили сбор.",
+            "en": "The spark turned out to be an old warrior. He asked the runaway where {he|she} came from and, hearing the answer, lit up: he was from those parts himself, only six centuries earlier. The warrior remembered the river, the mill and the goat that grazed by the mill. “Did it butt too?” asked the runaway. “Did it ever,” sighed the warrior, and grumbled for a long time that in his day the village only stole apples, and only on feast days. Just then a horn on the cross sounded the assembly."
+          }
+        },
+        {
+          "at": 0.3,
+          "title": {
+            "ru": "Смирно!",
+            "en": "Attention!"
+          },
+          "text": {
+            "ru": "Огни выстроились в шеренги, и кто-то скомандовал: «Смирно!» {Беглец|Беглянка} по старой памяти {юркнул|юркнула} за чужую спину. {Его|Её} вежливо вытащили обратно и поставили перед строем. На щите командира висел {его|её} портрет, «{Лучший работник|Лучшая работница} месяца», и весь крест разом отдал {беглецу|беглянке} честь. {Беглец|Беглянка} {стоял|стояла} навытяжку и {ждал|ждала}, когда же начнут ловить.",
+            "en": "The lights formed ranks, and someone gave the command: “Attention!” From old habit the runaway slipped behind someone's back. {He|She} was politely pulled out again and placed in front of the ranks. On the commander's shield hung {his|her} portrait, “Employee of the Month”, and the whole cross saluted the runaway at once. The runaway stood stiffly to attention and waited for the chase to begin."
+          }
+        },
+        {
+          "at": 0.45,
+          "title": {
+            "ru": "Строевая",
+            "en": "Drill"
+          },
+          "text": {
+            "ru": "Ловить не начали, а начали строевую. «Шагом – марш!» – и тут оказалось, что лучше {беглеца|беглянки} не шагает никто на всём Марсе: ровно, без устали, будто {он|она} так всю жизнь {ходил|ходила}, а {он|она}, собственно, так и {ходил|ходила}. Командир обошёл {его|её} кругом и сказал: «Этому не учат. Это нахаживают». Строй одобрительно мигнул, и {беглец|беглянка} впервые {покраснел|покраснела} от похвалы, а не от стыда. Вечером земляк показал {ему|ей} своё оружие.",
+            "en": "The chase did not begin; drill did. “Quick – march!” – and it turned out that nobody on all of Mars marched better than the runaway: steady, tireless, as if {he'd|she'd} walked like this all {his|her} life – which, in fact, {he|she} had. The commander walked round {him|her} and said, “That isn't taught. That's walked into you.” The ranks blinked approvingly, and for the first time the runaway blushed from praise rather than shame. That evening {his|her} countryman showed {him|her} his weapon."
+          }
+        },
+        {
+          "at": 0.6,
+          "title": {
+            "ru": "Ветка вместо меча",
+            "en": "A Branch for a Sword"
+          },
+          "text": {
+            "ru": "Меч у земляка был не железный, а из света. {Беглец|Беглянка} в ответ, не найдя ничего лучше, {протянул|протянула} ему ветку. Старый воин принял её, как принимают знамя: двумя руками, с поклоном. Потом поднял ветку и отсалютовал ею, как мечом, и весь крест повторил за ним. «Дешёвое у нас оружие, – сказал земляк, – зато ни разу никого не ранило». {Беглец|Беглянка} {подумал|подумала}, что в аду за такую ветку дрались бы до вечера.",
+            "en": "The countryman's sword was not of iron but of light. In return, finding nothing better, the runaway held out a branch. The old warrior received it as one receives a banner: with both hands and a bow. Then he raised the branch and saluted with it like a sword, and the whole cross followed him. “Cheap weapons we have,” said the countryman, “but they've never wounded anyone.” The runaway thought that in hell people would have fought over a branch like that till nightfall."
+          }
+        },
+        {
+          "at": 0.8,
+          "title": {
+            "ru": "Караул",
+            "en": "The Watch"
+          },
+          "text": {
+            "ru": "Ночи на Марсе не бывает, но огни на кресте по обычаю притихли, и сменился караул. {Беглец|Беглянка} {спросил|спросила}, кого тут сторожить, если врагов нет. «Мы стоим за тех, кто ещё в пути, – ответил земляк. – Раньше и за тебя стояли». {Беглец|Беглянка} {прикинул|прикинула}, сколько ночей {он шёл|она шла}, и {понял|поняла}, что всё это время кто-то не спал из-за {него|неё}. А выше, над крестом, разгорался серебряный свет.",
+            "en": "There is no night on Mars, but by custom the lights on the cross grew quiet, and the watch was changed. The runaway asked whom they guarded here if there were no enemies. “We stand watch for those still on the road,” replied the countryman. “We used to stand for you, too.” The runaway reckoned up the nights {he|she} had walked and understood that all that time somebody had stayed awake on {his|her} account. And higher up, above the cross, a silver light was kindling."
+          }
+        }
+      ],
+      "gate": {
+        "ru": "Крест выстроил для {беглеца|беглянки} коридор из огней, и {беглец|беглянка} {прошёл|прошла} по нему строевым шагом – иначе было неловко. Земляк крикнул вслед, чтобы {кланялся|кланялась} мельнице, если увидит. {Беглец|Беглянка} {обещал|обещала}, хотя мельниц в раю пока не {встречал|встречала}.",
+        "en": "The cross made a corridor of lights for the runaway, and {he|she} walked through it at a parade step – anything else felt awkward. The countryman called after {him|her} to give {his|her} regards to the mill if {he|she} saw it. The runaway promised, though {he|she} hadn't yet seen any mills in paradise."
+      }
+    },
+    {
+      "id": "s6",
+      "scenes": [
+        {
+          "at": 0.0,
+          "title": {
+            "ru": "Буквы в небе",
+            "en": "Letters in the Sky"
+          },
+          "text": {
+            "ru": "Юпитер был белый, как снег на солнце. Души здесь не стояли на месте, а летали стаями и складывались в буквы – одну за другой, как перо писца выводит строку. {Беглец|Беглянка} {читал|читала}, как читают вывеску на ярмарке, по слогам, едва буква успевала встать на место. «Лю-би-те», – {прочитал он|прочитала она} вслух. Следующее слово складывалось медленнее: кто-то явно опаздывал.",
+            "en": "Jupiter was white, like snow in sunshine. The souls here did not stay put; they flew in flocks and formed letters – one after another, the way a scribe's pen draws a line. The runaway read the way one reads a fairground sign, syllable by syllable, as soon as each letter settled into place. “Lo-ve,” {he|she} read aloud. The next word was forming more slowly: someone was clearly running late."
+          }
+        },
+        {
+          "at": 0.15,
+          "title": {
+            "ru": "Запятая",
+            "en": "The Comma"
+          },
+          "text": {
+            "ru": "Опаздывала одна душа: ей выпало быть запятой. Вся надпись ждала её в небе, и никто не торопил. Душа прилетела, запыхавшись, извинилась перед каждой буквой и встала на своё место. {Беглец|Беглянка} {прочитал|прочитала} целиком, медленно, шевеля губами: «Любите справедливость, судящие землю». А последняя буква вдруг дрогнула и начала разрастаться во что-то совсем другое.",
+            "en": "One soul was running late: it had been assigned to be the comma. The whole inscription waited for it in the sky, and nobody hurried it. The soul arrived out of breath, apologised to every letter and took its place. The runaway read the whole thing, slowly, moving {his|her} lips: “Love justice, you who judge the earth.” And then the last letter suddenly trembled and began to grow into something else entirely."
+          }
+        },
+        {
+          "at": 0.3,
+          "title": {
+            "ru": "Орёл",
+            "en": "The Eagle"
+          },
+          "text": {
+            "ru": "Последняя буква распустилась в огромного орла из огней. В нём были тысячи душ, и каждая знала, где ей светить. Орёл повернул голову и заговорил одним голосом – «я», хотя в нём звучали тысячи и любая из них имела бы право сказать «мы». {Беглец|Беглянка} такого не {видел|видела} даже в аду, где бесы очень любили строиться. Орёл замолчал и посмотрел прямо на {него|неё}.",
+            "en": "The last letter blossomed into a vast eagle of lights. There were thousands of souls in it, and each knew where to shine. The eagle turned its head and spoke in a single voice – saying “I”, though thousands sounded in it and any of them would have had the right to say “we”. The runaway had never seen anything like it, not even in hell, where the demons were very fond of lining up. The eagle fell silent and looked straight at {him|her}."
+          }
+        },
+        {
+          "at": 0.45,
+          "title": {
+            "ru": "Не моё ведомство",
+            "en": "Not My Department"
+          },
+          "text": {
+            "ru": "{Беглец|Беглянка} {понял|поняла}: вот он, подвох, сейчас справедливые будут судить. {Он|Она} {сунул|сунула} ветки за пазуху и {приготовился|приготовилась} слушать, за что. «Я судил царей, – сказал орёл, – а беглецов не судил никогда. Да и царей теперь не сужу, только помню». Помолчав, он добавил, что дела – не его ведомство: дела смотрят у самых ворот, наверху. {Беглец|Беглянка} {запомнил|запомнила} про ворота, и это засело в {нём|ней}, как заноза в босой пятке.",
+            "en": "The runaway understood: here it is, the catch – now the just would judge {him|her}. {He|She} stuffed {his|her} branches inside {his|her} shirt and got ready to hear what for. “I judged kings,” said the eagle, “and I never judged runaways. And kings I no longer judge – I only remember.” After a pause it added that case files were not its department: files were looked at by the gates, at the very top. The runaway remembered about the gates, and it stuck in {him|her} like a splinter in a bare heel."
+          }
+        },
+        {
+          "at": 0.6,
+          "title": {
+            "ru": "Перо по расписанию",
+            "en": "A Feather on the Roster"
+          },
+          "text": {
+            "ru": "Оказалось, орёл собирается по строгому расписанию: у каждой души своё перо, свой час и своя очередь. Один из справедливых показал {беглецу|беглянке} свиток с росписью и спросил, не хочет ли {тот|та} побыть пером. {Беглеца|Беглянку} поставили на самый кончик левого крыла – крошечным огоньком среди тысяч. {Он|Она} {светил|светила} изо всех сил и {боялся|боялась} моргнуть. Орёл, говорят, в тот день летел чуть-чуть вбок, но никто не сказал ни слова. Потом {беглецу|беглянке} показали глаз орла.",
+            "en": "It turned out the eagle was assembled to a strict schedule: each soul had its own feather, its own hour and its own turn. One of the just showed the runaway the scroll with the roster and asked if {he|she} would like to be a feather for a while. They placed {him|her} at the very tip of the left wing – a tiny light among thousands. {He|She} shone with all {his|her} might and was afraid to blink. That day, they say, the eagle flew a little to one side, but nobody said a word. Afterwards they showed the runaway the eagle's eye."
+          }
+        },
+        {
+          "at": 0.8,
+          "title": {
+            "ru": "Глаз орла",
+            "en": "The Eagle's Eye"
+          },
+          "text": {
+            "ru": "Глаз орла сложен из шести самых справедливых, и {беглец|беглянка} {ожидал|ожидала} увидеть там одних царей. А {увидел|увидела}, среди прочих, человека, о котором на земле никто бы и не подумал, что он здесь окажется. «Наверху справедливость не такая, какой её ждут внизу, – сказал орёл. – Она шире». {Беглец|Беглянка} {вспомнил|вспомнила} о своём деле и впервые чуть-чуть {понадеялся|понадеялась}. А выше всё стихло, будто кто-то приложил палец к губам.",
+            "en": "The eagle's eye is made of the six most just, and the runaway expected to see only kings there. But {he|she} saw, among others, a man nobody on earth would ever have thought would end up here. “Justice up here is not what they expect down there,” said the eagle. “It is wider.” The runaway thought of {his|her} own case file and, for the first time, dared to hope a little. And above, everything fell silent, as if someone had put a finger to their lips."
+          }
+        }
+      ],
+      "gate": {
+        "ru": "Орёл расправил крылья и рассыпался на тысячи огней, а огни сложились в новую строку – в прощание. {Беглец|Беглянка} {прочитал|прочитала} его {первым|первой}, по слогам, но без запинки. Запятая на этот раз прилетела вовремя и очень этим гордилась.",
+        "en": "The eagle spread its wings and scattered into thousands of lights, and the lights formed a new line – a farewell. The runaway read it first, syllable by syllable, but without stumbling. This time the comma arrived on time and was very proud of it."
+      }
+    },
+    {
+      "id": "s7",
+      "scenes": [
+        {
+          "at": 0.0,
+          "title": {
+            "ru": "Тишина",
+            "en": "Silence"
+          },
+          "text": {
+            "ru": "На Сатурне не пели. {Беглец|Беглянка} сначала {решил|решила}, что что-то случилось, но {ему|ей} шёпотом объяснили: здесь поют так, что {он|она} бы этого пока не {вынес|вынесла}. Свет был прозрачный, как лёд над родником, и такой тихий, что собственные шаги показались {беглецу|беглянке} топотом. {Он|Она} {пошёл|пошла} на цыпочках. Впереди, посреди тишины, стояло что-то золотое и очень высокое.",
+            "en": "On Saturn nobody sang. At first the runaway thought something had happened, but someone explained in a whisper: here they sing in a way {he|she} couldn't yet bear. The light was clear as the ice over a spring, and so quiet that {his|her} own steps sounded like stomping. {He|She} went on tiptoe. Ahead, in the middle of the silence, stood something golden and very tall."
+          }
+        },
+        {
+          "at": 0.15,
+          "title": {
+            "ru": "Золотая лестница",
+            "en": "The Golden Ladder"
+          },
+          "text": {
+            "ru": "Это была лестница – золотая, и конца у неё видно не было. По ней спускались и поднимались души, как галки на рассвете: одни взлетают, другие садятся, третьи кружат на месте. Это были созерцатели – те, кто при жизни умел подолгу молчать и смотреть. {Беглец|Беглянка} {задрал|задрала} голову так, что чуть не {упал|упала}. {Ему|Ей} впервые в жизни захотелось идти не куда-то, а просто вверх. Но сперва {ему|ей} показали, где здесь висит {его|её} портрет.",
+            "en": "It was a ladder – golden, with no end in sight. Souls went down and up it like jackdaws at dawn: some take off, some land, some circle on the spot. These were the contemplatives – those who in life knew how to keep silent and look for a long time. The runaway tipped {his|her} head back so far {he|she} nearly fell over. For the first time in {his|her} life {he|she} wanted to go not somewhere, but simply up. But first they showed {him|her} where {his|her} portrait hung here."
+          }
+        },
+        {
+          "at": 0.3,
+          "title": {
+            "ru": "Просьба не аплодировать",
+            "en": "Kindly Refrain from Applause"
+          },
+          "text": {
+            "ru": "Портрет висел у подножия лестницы в скромной рамке, и подпись «{Лучший работник|Лучшая работница} месяца» была выведена очень мелко, чтобы не шуметь. Под ним кто-то прикрепил табличку: «Просьба не аплодировать». Созерцатели подходили, смотрели на портрет, потом на {беглеца|беглянку} и медленно моргали в знак одобрения. {Беглец|Беглянка} тоже {моргнул|моргнула} в ответ. Сколько длился этот обмен любезностями, {он|она} сказать не {мог|могла}.",
+            "en": "The portrait hung at the foot of the ladder in a modest frame, and the caption “Employee of the Month” was lettered very small, so as not to make noise. Beneath it someone had fixed a sign: “Kindly refrain from applause.” The contemplatives came up, looked at the portrait, then at the runaway, and slowly blinked in approval. The runaway blinked back. How long this exchange of courtesies lasted, {he|she} could not say."
+          }
+        },
+        {
+          "at": 0.45,
+          "title": {
+            "ru": "Созерцание ветки",
+            "en": "Contemplating a Branch"
+          },
+          "text": {
+            "ru": "{Беглец|Беглянка}, как водится, {протянул|протянула} в благодарность ветку старому созерцателю. Тот взял её и стал смотреть. Смотрел долго: может, час, а может, год – на Сатурне это трудно различить. Потом вернул и сказал: «Хорошая. Ты ведь её ни разу толком не {видел|видела}». {Беглец|Беглянка} {взглянул|взглянула} на изгиб, на почку у основания, на два листочка – и правда, не {видел|видела}. Всю дорогу {он|она} ветки только {считал|считала}, а смотреть на них {ему|ей} в голову не приходило.",
+            "en": "As was {his|her} custom, the runaway held out a branch in thanks to an old contemplative. The old man took it and began to look at it. He looked for a long time: an hour, perhaps, or a year – on Saturn it is hard to tell. Then he handed it back and said, “A good one. You've never really seen it, have you?” The runaway looked at the curve, the bud at its base, the two little leaves – and it was true, {he|she} hadn't. All the way {he|she} had only counted {his|her} branches; looking at them had never occurred to {him|her}."
+          }
+        },
+        {
+          "at": 0.6,
+          "title": {
+            "ru": "Ступени",
+            "en": "The Rungs"
+          },
+          "text": {
+            "ru": "{Беглец|Беглянка} {полез|полезла} по лестнице и по привычке {стал|стала} считать ступени. На трёхсотой {сбился|сбилась}, {начал|начала} заново, на пятисотой {сбился|сбилась} снова. Мимо неспешно спускалась душа и шепнула: «Здесь не считают. Хотя ты, конечно, можешь, если тебе так легче». {Беглец|Беглянка} {подумал|подумала} и {перестал|перестала}. Лезть стало ничуть не тяжелее, а смотреть по сторонам – гораздо интереснее.",
+            "en": "The runaway began to climb the ladder and, out of habit, to count the rungs. At three hundred {he|she} lost count, started again, and at five hundred lost count again. A soul descending unhurriedly whispered as it passed, “We don't count here. Though of course you may, if it makes it easier.” The runaway thought it over and stopped. The climbing grew no harder, and looking around became far more interesting."
+          }
+        },
+        {
+          "at": 0.8,
+          "title": {
+            "ru": "Наверх",
+            "en": "Upwards"
+          },
+          "text": {
+            "ru": "Лестница всё не кончалась, а Сатурн внизу становился маленьким, как золотая монетка. {Беглец|Беглянка} ни разу не {остановился|остановилась}, хотя {мог|могла}: здесь никто не гнался и никто не торопил. Вдруг сверху донёсся единый возглас всех созерцателей разом, как гром, – и снова стало тихо. {Беглец|Беглянка} {вздрогнул|вздрогнула}, но {ему|ей} улыбнулись: это они так радуются, раз в вечность. Над последней ступенькой уже видны были звёзды.",
+            "en": "The ladder went on and on, and Saturn below shrank to the size of a golden coin. The runaway never once stopped, though {he|she} could have: here nobody chased {him|her} and nobody hurried {him|her}. Suddenly from above came a single cry from all the contemplatives at once, like thunder – and then it was quiet again. The runaway flinched, but they smiled at {him|her}: that is how they rejoice, once an eternity. Above the last rung the stars were already showing."
+          }
+        }
+      ],
+      "gate": {
+        "ru": "Последняя ступенька вывела {беглеца|беглянку} прямо к звёздам. {Он|Она} {обернулся|обернулась}, чтобы поблагодарить, но лестница уже тихо светилась внизу и никого не ждала. {Беглец|Беглянка} {поклонился|поклонилась} ей шёпотом – если так вообще можно поклониться.",
+        "en": "The last rung brought the runaway straight out among the stars. {He|She} turned round to say thank you, but the ladder was already glowing quietly below and waiting for no one. The runaway bowed to it in a whisper – if one can bow that way at all."
+      }
+    },
+    {
+      "id": "s8",
+      "scenes": [
+        {
+          "at": 0.0,
+          "title": {
+            "ru": "Горошина",
+            "en": "The Pea"
+          },
+          "text": {
+            "ru": "Среди неподвижных звёзд {беглецу|беглянке} велели оглянуться. {Он|Она} {посмотрел|посмотрела} вниз и {увидел|увидела} все семь сфер, а под ними Землю – маленькую, как горошина. Где-то на этой горошине был ад со всеми кругами, гора Чистилища, Ахерон, где {он проснулся|она проснулась}, и вся пройденная дорога – всё помещалось под ногтем. {Беглец|Беглянка} {смотрел|смотрела} долго, а потом {засмеялся|засмеялась} вслух, впервые за весь путь. Тогда {его|её} попросили показать, как {он шёл|она шла}.",
+            "en": "Among the fixed stars the runaway was told to look back. {He|She} looked down and saw all seven spheres, and below them the Earth – small as a pea. Somewhere on that pea was hell with all its circles, the mountain of Purgatory, the Acheron where {he|she} had woken up, and the whole road {he|she} had walked – all of it would fit under a fingernail. The runaway gazed for a long time, and then laughed out loud, for the first time on the whole journey. So they asked {him|her} to show how {he|she} had come."
+          }
+        },
+        {
+          "at": 0.15,
+          "title": {
+            "ru": "Вниз, чтобы выйти",
+            "en": "Down, to Get Out"
+          },
+          "text": {
+            "ru": "Души собрались вокруг, и {беглец|беглянка} {повёл|повела} пальцем по горошине: вот ворота, вот тут все бегут наверх, а {он|она} – вниз, на самое дно, по шерсти Люцифера, и вдруг низ стал верхом. «Вниз, чтобы выйти? – переспросила одна душа. – Ловко». {Беглец|Беглянка} {вспомнил|вспомнила} старого грешника, который шепнул {ему|ей} про дно, и {пожалел|пожалела}, что не может сказать ему спасибо. Звёзды пообещали светить в ту сторону чуть ярче. А в стороне одна россыпь звёзд выглядела подозрительно знакомо.",
+            "en": "The souls gathered round, and the runaway traced {his|her} finger over the pea: here are the gates, here everyone runs upwards, and {he|she} goes down, to the very bottom, down Lucifer's fur, and suddenly down becomes up. “Down, in order to get out?” one soul repeated. “Clever.” The runaway remembered the old sinner who had whispered to {him|her} about the bottom, and was sorry {he|she} couldn't thank him. The stars promised to shine a little brighter in that direction. And off to one side, a scattering of stars looked suspiciously familiar."
+          }
+        },
+        {
+          "at": 0.3,
+          "title": {
+            "ru": "Созвездие",
+            "en": "The Constellation"
+          },
+          "text": {
+            "ru": "Кто-то из здешних душ выложил из звёзд созвездие: {человечек|человечка} бежит, ноги врозь, в руке ветка. Под ним звёздами, чуть криво, было выведено: «{Лучший работник|Лучшая работница} месяца». {Беглец|Беглянка} {узнал|узнала} себя по ветке. «Похоже?» – с тревогой спросили авторы. {Беглец|Беглянка} {ответил|ответила}, что на первых листах в аду {его|её} рисовали с рогами, так что лучше {его|её} ещё никто не рисовал. Вечером к {нему|ней} подошли трое с вопросами.",
+            "en": "One of the souls here had laid out a constellation in stars: a little {man|woman} running, legs apart, a branch in {his|her} hand. Beneath it, in stars and slightly crooked, was written: “Employee of the Month.” The runaway recognised {himself|herself} by the branch. “Does it look like you?” the authors asked anxiously. The runaway answered that on the first posters in hell they had drawn {him|her} with horns, so nobody had ever drawn {him|her} better. That evening three souls came to {him|her} with questions."
+          }
+        },
+        {
+          "at": 0.45,
+          "title": {
+            "ru": "Три вопроса",
+            "en": "Three Questions"
+          },
+          "text": {
+            "ru": "Это не экзамен, сразу заверили {его|её}. Первая душа спросила, во что {он верил|она верила} в дороге. «Что выход на дне», – {сказал|сказала} {беглец|беглянка}. Вторая спросила, на что {он надеялся|она надеялась}. «Что когда-нибудь дойду». Третья спросила, что {он любил|она любила}, и {беглец|беглянка} долго {молчал|молчала}, а потом {сказал|сказала}: «Дорогу, наверное. И тех, кто на ней попадался». Никто ничего не записал, все трое только кивнули, и это почему-то было важнее любой записи. {Беглец|Беглянка} {полез|полезла} за ветками.",
+            "en": "It's not an exam, they assured {him|her} at once. The first soul asked what {he|she} had believed in on the road. “That the way out was at the bottom,” said the runaway. The second asked what {he|she} had hoped for. “That one day I'd get there.” The third asked what {he|she} had loved, and the runaway was silent a long while, then said, “The road, I suppose. And whoever I met on it.” Nobody wrote anything down; all three just nodded, and somehow that mattered more than any record. The runaway reached for {his|her} branches."
+          }
+        },
+        {
+          "at": 0.6,
+          "title": {
+            "ru": "Ветка среди звёзд",
+            "en": "A Branch among the Stars"
+          },
+          "text": {
+            "ru": "Каждой из трёх душ {беглец|беглянка} {протянул|протянула} по ветке – больше отблагодарить было нечем. Первая повесила свою ветку прямо в небо, между двух звёзд, и та слабо засветилась. Вторая и третья сделали так же. Теперь среди неподвижных звёзд есть маленькое новое созвездие – «Ветка», и, говорят, его видно с Земли, если очень устать и посмотреть вверх. {Беглец|Беглянка} {пересчитал|пересчитала} свои: осталось совсем немного.",
+            "en": "To each of the three souls the runaway held out a branch – {he|she} had nothing else to thank them with. The first hung hers right in the sky, between two stars, and it began to glow faintly. The second and third did the same. Now among the fixed stars there is a small new constellation, “The Branch”, and they say it can be seen from Earth if you are very tired and look up. The runaway counted what {he|she} had left: only a few."
+          }
+        },
+        {
+          "at": 0.8,
+          "title": {
+            "ru": "Последний взгляд вниз",
+            "en": "One Last Look Down"
+          },
+          "text": {
+            "ru": "Перед тем как идти дальше, {беглец|беглянка} ещё раз {посмотрел|посмотрела} на горошину. Где-то там, в самом её начале, кто-то другой носил теперь за толпой пустое знамя – {его|её} прежняя работа, – а какой-нибудь новенький стоял на берегу Ахерона и не знал, куда бежать. {Беглец|Беглянка} {пожелал|пожелала} им всем доброй дороги, вслух, на всякий случай. А выше звёзд висела точка – такая маленькая и такая яркая, что смотреть на неё было и больно, и хорошо.",
+            "en": "Before moving on, the runaway looked at the pea once more. Somewhere down there, at its very beginning, someone else was now carrying an empty banner behind a crowd – {his|her} old job – and some newcomer stood on the bank of the Acheron, not knowing where to run. The runaway wished them all a good road, out loud, just in case. And above the stars hung a point – so small and so bright that looking at it both hurt and felt good."
+          }
+        }
+      ],
+      "gate": {
+        "ru": "Звёзды расступились без всяких церемоний, только созвездие с человечком помахало {беглецу|беглянке} веткой. {Беглец|Беглянка} {помахал|помахала} в ответ. Горошина Земли осталась позади, и почему-то от этого не стало грустно.",
+        "en": "The stars parted without any ceremony; only the constellation with the little {man|woman} waved its branch at the runaway. {He|She} waved back. The pea of the Earth was left behind, and somehow that didn't make {him|her} sad."
+      }
+    },
+    {
+      "id": "s9",
+      "scenes": [
+        {
+          "at": 0.0,
+          "title": {
+            "ru": "Точка",
+            "en": "The Point"
+          },
+          "text": {
+            "ru": "Здесь не было ни звёзд, ни планет – только прозрачное небо, которое вертелось быстрее всех. А посредине стояла точка света, меньше игольного ушка и ярче всего, что {беглец|беглянка} когда-либо {видел|видела}. Вокруг неё кружились девять огненных колец: чем ближе к точке, тем быстрее и ярче. {Беглец|Беглянка} {прищурился|прищурилась} и {разглядел|разглядела}, что кольца не из огня. Они были из крыльев.",
+            "en": "Here there were no stars or planets – only a clear sky that turned faster than all the others. And in the middle stood a point of light, smaller than the eye of a needle and brighter than anything the runaway had ever seen. Around it circled nine fiery rings: the nearer the point, the faster and brighter. The runaway squinted and made out that the rings were not made of fire. They were made of wings."
+          }
+        },
+        {
+          "at": 0.15,
+          "title": {
+            "ru": "Перекличка",
+            "en": "Roll Call"
+          },
+          "text": {
+            "ru": "Кольца были ангелы, и к {беглецу|беглянке} вышел ангел-распорядитель, чтобы всё объяснить по порядку. Он перечислял чины от точки наружу: серафимы, херувимы, престолы, господства, силы, власти, начала, архангелы, ангелы. На каждое название целое кольцо отзывалось: «Здесь!» – и небо гудело, как собор. {Беглец|Беглянка} {спросил|спросила}, зачем перекличка, если никто никогда не отсутствует. «Порядок», – ответил распорядитель с нежностью.",
+            "en": "The rings were angels, and an angel-steward came out to the runaway to explain everything in order. He listed the orders from the point outward: Seraphim, Cherubim, Thrones, Dominions, Virtues, Powers, Principalities, Archangels, Angels. At each name the whole ring answered, “Present!” – and the sky hummed like a cathedral. The runaway asked why they took a roll call if nobody was ever absent. “Order,” said the steward tenderly."
+          }
+        },
+        {
+          "at": 0.3,
+          "title": {
+            "ru": "Откуда время",
+            "en": "Where Time Comes From"
+          },
+          "text": {
+            "ru": "Распорядитель объяснил, что отсюда небо начинает вертеться, а значит, отсюда и берётся время, как дерево из корней. Все дни внизу растут отсюда. {Беглец|Беглянка} по привычке {спросил|спросила}, сколько же {он|она} уже идёт. «Здесь этого не меряют, – сказал ангел. – Но ты иди, тебе полезно». {Беглец|Беглянка} {подумал|подумала}, что то же самое мог бы сказать бес-приказчик, только совсем другим голосом. Потом {он попробовал|она попробовала} сосчитать ангелов.",
+            "en": "The steward explained that this is where the sky begins to turn, and so this is where time comes from, as a tree comes from its roots. All the days below grow from here. Out of habit the runaway asked how long {he|she} had been walking. “We don't measure that here,” said the angel. “But keep walking, it's good for you.” The runaway thought that the demon foreman could have said the same thing, only in a completely different voice. Then {he|she} tried to count the angels."
+          }
+        },
+        {
+          "at": 0.45,
+          "title": {
+            "ru": "Сколько ангелов",
+            "en": "How Many Angels"
+          },
+          "text": {
+            "ru": "{Беглец|Беглянка} всю дорогу {считал|считала} ветки и {решил|решила} сосчитать и ангелов. {Дошёл|Дошла} до тысячи, потом до второй, потом {сбился|сбилась}. Распорядитель рассказал {ему|ей} про шахматную доску: на первую клетку кладут зерно, на вторую два, на третью четыре – и так до последней. «Нас больше», – сказал он мягко. {Беглец|Беглянка} впервые в жизни {сдался|сдалась} и {бросил|бросила} считать, и {ему|ей} стало легко, как будто {снял|сняла} с плеч мешок. Распорядитель тем временем с любопытством поглядывал на {его|её} ветки.",
+            "en": "The runaway had counted branches all the way and decided to count the angels too. {He|She} got to a thousand, then a second thousand, then lost count. The steward told {him|her} about the chessboard: one grain on the first square, two on the second, four on the third – and so on to the last. “There are more of us,” he said gently. For the first time in {his|her} life the runaway gave up and stopped counting, and {he|she} felt as light as if {he|she} had put down a sack. Meanwhile the steward kept glancing at {his|her} branches with curiosity."
+          }
+        },
+        {
+          "at": 0.6,
+          "title": {
+            "ru": "Ангел с веткой",
+            "en": "An Angel with a Branch"
+          },
+          "text": {
+            "ru": "{Беглец|Беглянка} {протянул|протянула} распорядителю ветку. Ангел замер: ему никогда ничего не дарили, он только служил. Он взял ветку обеими руками – их было ровно две, {беглец|беглянка} невольно {проверил|проверила} – и спросил, что с ней полагается делать. «Просто держи», – {сказал|сказала} {беглец|беглянка}. Ангел держал ветку так бережно, что ближайшее кольцо сбавило ход, чтобы посмотреть. Не выпуская ветки, распорядитель кашлянул и сказал, что у него для {беглеца|беглянки} есть дело.",
+            "en": "The runaway held out a branch to the steward. The angel froze: no one had ever given him anything; he only served. He took the branch in both hands – there were exactly two, the runaway couldn't help checking – and asked what one was supposed to do with it. “Just hold it,” said the runaway. The angel held the branch so carefully that the nearest ring slowed down to look. Still holding it, the steward coughed and said there was a matter he must raise."
+          }
+        },
+        {
+          "at": 0.8,
+          "title": {
+            "ru": "Дело тонкое",
+            "en": "A Thin File"
+          },
+          "text": {
+            "ru": "Дело было такое: {беглецу|беглянке} полагалось сдать свою папку, чтобы её заранее отправили наверх, к воротам. {Беглец|Беглянка} {достал|достала} из-за пазухи то, что осталось после Леты, – размокший пустой переплёт с одной упрямой строкой, которую {он|она} так и не {дочитал|дочитала}. Ангел заглянул внутрь и сказал: «Дело тонкое». {Беглец|Беглянка} {понял|поняла} это так, что хуже некуда: вот он, подвох, которого {он ждал|она ждала} от самой Луны. А впереди поднималось что-то белое, похожее на розу.",
+            "en": "The matter was this: the runaway was to hand in {his|her} case file, so that it could be sent ahead to the gates. From inside {his|her} shirt {he|she} took what was left after Lethe – a soggy, empty cover with one stubborn line {he|she} had never finished reading. The angel looked inside and said, “Thin.” The runaway took this to mean things could not be worse: here it was, the catch {he|she} had been waiting for ever since the Moon. And ahead something white was rising, like a rose."
+          }
+        }
+      ],
+      "gate": {
+        "ru": "Девять колец разом сбавили ход, и в небе стало тихо, как перед началом службы. Ангел-распорядитель, всё ещё с веткой в руках, проводил {беглеца|беглянку} до края и пожелал {ему|ей} удачи, хотя удача тут была ни при чём. Дальше был только свет.",
+        "en": "All nine rings slowed at once, and the sky went quiet, as before a service begins. The angel-steward, still holding the branch, walked the runaway to the edge and wished {him|her} luck, though luck had nothing to do with it. Beyond was only light."
+      }
+    },
+    {
+      "id": "s10",
+      "scenes": [
+        {
+          "at": 0.0,
+          "title": {
+            "ru": "Река света",
+            "en": "The River of Light"
+          },
+          "text": {
+            "ru": "Сначала была река – не из воды, а из света, между берегами, сплошь заросшими цветами. Из реки вылетали искры, садились на цветы, как пчёлы, и ныряли обратно. {Беглецу|Беглянке} сказали: пей глазами. {Он|Она} не {понял|поняла} как, но {наклонился|наклонилась} и {умылся|умылась} этим светом, как когда-то {умывался|умывалась} росой на берегу Чистилища. Когда {он поднял|она подняла} голову, река уже не текла вдаль, а лежала кругом.",
+            "en": "First there was a river – not of water but of light, between banks overgrown with flowers. Sparks flew up out of the river, settled on the flowers like bees, and dived back in. The runaway was told: drink with your eyes. {He|She} didn't understand how, but {he|she} bent down and washed {his|her} face in that light, as {he|she} had once washed in the dew on the shore of Purgatory. When {he|she} lifted {his|her} head, the river no longer ran into the distance – it lay in a circle."
+          }
+        },
+        {
+          "at": 0.13,
+          "title": {
+            "ru": "Белая роза",
+            "en": "The White Rose"
+          },
+          "text": {
+            "ru": "Круг раскрылся в белую розу такой величины, что краёв её {беглец|беглянка} не {видел|видела}. Лепестки были рядами сидений, ряд над рядом, как в огромном соборе, и на них сидели все блаженные, в белом. Между рядами летали ангелы с золотыми лицами и носили что-то от лепестка к лепестку, как пчёлы мёд. {Беглец|Беглянка} {стоял|стояла} внизу в своей серой рубахе и впервые за весь путь {стеснялся|стеснялась} не грехов, а рубахи. А у подножия розы стоял маленький стол, и к нему тянулась очередь.",
+            "en": "The circle opened into a white rose so large that the runaway could not see its edges. Its petals were rows of seats, row upon row, as in a vast cathedral, and on them sat all the blessed, in white. Between the rows flew angels with golden faces, carrying something from petal to petal, like bees with honey. The runaway stood below in {his|her} grey shirt, and for the first time on the whole road {he|she} was embarrassed not by {his|her} sins but by {his|her} shirt. And at the foot of the rose stood a small desk, with a queue leading up to it."
+          }
+        },
+        {
+          "at": 0.26,
+          "title": {
+            "ru": "Очередь",
+            "en": "The Queue"
+          },
+          "text": {
+            "ru": "Очередь была самая вежливая на свете: каждый пропускал вперёд каждого, и поэтому она не двигалась вовсе. Наконец кто-то предложил порядок: первым идёт тот, кто дольше всех шёл. Все посчитали – и все разом посмотрели на {беглеца|беглянку}. {Он попятился|Она попятилась}, по привычке высматривая, куда бы спрятаться. {Его|Её} взяли под руки и с большим почётом поставили {первым|первой}. Пока за столом раскладывали бумаги, {беглец|беглянка} {поднял|подняла} глаза на розу.",
+            "en": "It was the most polite queue in the world: everyone let everyone else go first, and so it didn't move at all. At last someone proposed an order: the first to go would be whoever had walked the longest. Everyone worked it out – and everyone at once looked at the runaway. {He|She} backed away, looking out of habit for somewhere to hide. They took {him|her} by the arms and with great honour put {him|her} at the front. While papers were being laid out on the desk, the runaway raised {his|her} eyes to the rose."
+          }
+        },
+        {
+          "at": 0.4,
+          "title": {
+            "ru": "Все, кого {встречал|встречала}",
+            "en": "Everyone {He|She} Met"
+          },
+          "text": {
+            "ru": "С лепестков {ему|ей} махали. {Беглец|Беглянка} {присмотрелся|присмотрелась} и {узнал|узнала}: вот душа с Луны, что не дозолотила рамку, вот самый скромный с Меркурия, изо всех сил старается не выделяться, вот та, чьё письмо дошло. Земляк с Марса показывал на {него|неё} соседям: «{Наш|Наша}, с мельницы». Где-то в вышине медленно моргнул созерцатель, а запятая с Юпитера сидела, конечно, на своём месте. {Беглец|Беглянка} {махал|махала} всем сразу и не {знал|знала}, куда девать вторую руку, с ветками.",
+            "en": "People were waving at {him|her} from the petals. The runaway looked closer and recognised them: there was the soul from the Moon who never finished gilding the frame, there was the most modest from Mercury, trying with all his might not to stand out, there was the one whose letter had arrived. The countryman from Mars was pointing {him|her} out to his neighbours: “{He's|She's} ours, from the mill.” Somewhere high above, a contemplative blinked slowly, and the comma from Jupiter was, of course, in its place. The runaway waved to everyone at once and didn't know what to do with {his|her} other hand, the one holding the branches."
+          }
+        },
+        {
+          "at": 0.55,
+          "title": {
+            "ru": "Последние ветки",
+            "en": "The Last Branches"
+          },
+          "text": {
+            "ru": "{Беглец|Беглянка} {пересчитал|пересчитала} ветки: осталось всего несколько, сухих и помятых. Здесь они никому не были нужны – ни на взятку, ни в уплату, ни на чай. {Он|Она} {подумал|подумала} было положить их на землю, но земли тут не было, а бросать на пол рая было неловко. Так что {он оставил|она оставила} их при себе – по привычке, как носят в кармане ключ от дома, которого больше нет. Тут из-за стола раздалось: «Следующий!»",
+            "en": "The runaway counted {his|her} branches: only a few were left, dry and crumpled. Here nobody needed them – not for bribes, not for payment, not for tips. {He|She} thought of putting them down on the ground, but there was no ground here, and dropping them on the floor of paradise felt awkward. So {he|she} kept them – out of habit, the way you keep in your pocket the key to a house that is no longer there. Then from behind the desk came: “Next!”"
+          }
+        },
+        {
+          "at": 0.7,
+          "title": {
+            "ru": "Привратник",
+            "en": "The Gatekeeper"
+          },
+          "text": {
+            "ru": "За столом сидел старый ангел-привратник в очках, со связкой ключей на поясе и толстой книгой перед собой. За его спиной висел всё тот же портрет, «{Лучший работник|Лучшая работница} месяца», и под ним кто-то приписал: «Ожидается». Привратник поглядел на портрет, потом на {беглеца|беглянку}, сверил и остался доволен сходством. «Ну-с», – сказал он и протянул руку. Ангел-гонец положил перед ним дело {беглеца|беглянки}, самое тонкое за всю историю этого стола.",
+            "en": "At the desk sat an old gatekeeper angel in spectacles, with a bunch of keys at his belt and a thick book in front of him. Behind him hung that same portrait, “Employee of the Month”, and under it someone had added: “Expected.” The gatekeeper looked at the portrait, then at the runaway, compared them, and was pleased with the likeness. “Well, now,” he said, and held out his hand. A messenger angel laid the runaway's case file before him – the thinnest in the whole history of that desk."
+          }
+        },
+        {
+          "at": 0.85,
+          "title": {
+            "ru": "Одна строка",
+            "en": "One Line"
+          },
+          "text": {
+            "ru": "Привратник раскрыл папку. Внутри было пусто – всё смыла Лета, только внизу единственного листа, мелко, держалась одна строка, которую не взяла никакая река. Привратник поправил очки и наклонился. Вся роза затихла: ангелы замерли с мёдом на полпути, блаженные подались вперёд. {Беглец|Беглянка} {стоял|стояла}, прижав к груди последние ветки, и {думал|думала}: ну, вот сейчас.",
+            "en": "The gatekeeper opened the file. Inside it was empty – Lethe had washed everything away; only at the bottom of a single sheet, in small letters, clung one line that no river had been able to take. The gatekeeper adjusted his spectacles and leaned closer. The whole rose fell silent: the angels stopped halfway with their honey, the blessed leaned forward. The runaway stood clutching {his|her} last branches to {his|her} chest and thought: well, here it comes."
+          }
+        }
+      ],
+      "gate": {
+        "ru": "«{crime}», – прочитал привратник вслух и нахмурился так, что {беглец|беглянка} {зажмурился|зажмурилась}. Потом привратник снял очки, посмотрел на {беглеца|беглянку} поверх стола – и улыбнулся: «{verdict}» Он отпер ворота, а ангел-казначей вышел вперёд и торжественно, двумя руками, вручил {беглецу|беглянке} жалованье за весь путь – золотую ветку. «За что?» – {спросил|спросила} {беглец|беглянка}. «{Шёл|Шла}», – ответил ангел. {coda}",
+        "en": "“{crime},” the gatekeeper read aloud, and frowned so hard that the runaway shut {his|her} eyes. Then the gatekeeper took off his spectacles, looked at the runaway over the desk – and smiled: “{verdict}” He unlocked the gates, and the angel-treasurer stepped forward and solemnly, with both hands, presented the runaway with {his|her} wages for the whole road – a golden branch. “What for?” asked the runaway. “For walking,” said the angel. {coda}"
+      }
+    }
+  ]
+}
