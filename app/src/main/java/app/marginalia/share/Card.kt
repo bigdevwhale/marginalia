@@ -52,7 +52,7 @@ object Card {
         p.done || p.part == Part.HEAVEN -> tr("За побег из ада и примерную ходьбу. {Награждён|Награждена} веткой.", "For escaping hell and exemplary walking. Rewarded with a branch.")
         p.part == Part.PURGATORY || p.part == Part.ANTE -> tr("{Беглый грешник|Беглая грешница}. {Замечен|Замечена} на горе. Ведёт себя подозрительно хорошо.", "Runaway sinner. Seen on the mountain. Behaving suspiciously well.")
         else -> when (Engine.posterLevel(p)) {
-            0 -> tr("{Беглый грешник|Беглая грешница}. Примет нет. Награда – ${branches(3)}.", "Runaway sinner. No features known. Reward: ${branches(3)}.")
+            0 -> tr("{Беглый грешник|Беглая грешница}. Особых примет нет. Награда – ${branches(3)}.", "Runaway sinner. No features known. Reward: ${branches(3)}.")
             1 -> tr("{Беглый грешник|Беглая грешница}. Ходит. Награда – ${branches(10)}.", "Runaway sinner. Walks. Reward: ${branches(10)}.")
             2 -> tr("{Беглый грешник|Беглая грешница}. Ходит быстро. Награда – ${branches(30)}.", "Runaway sinner. Walks fast. Reward: ${branches(30)}.")
             else -> tr("{Беглый грешник|Беглая грешница}. Особо {опасен|опасна}: ходит каждый день. Награда – ${branches(100)}.", "Runaway sinner. Most dangerous: walks every day. Reward: ${branches(100)}.")
@@ -67,7 +67,7 @@ object Card {
     }
 
     fun caption(w: World, p: Progress, kind: Kind, today: Long): String = when (kind) {
-        Kind.DAY -> tr("Сегодня ${num(w.steps(today))} ${stepsWord(w.steps(today))}. Бегу из ада, сейчас – «${p.current?.ru ?: "рай"}».",
+        Kind.DAY -> tr("Сегодня ${num(w.steps(today))} ${stepsWord(w.steps(today))}. Бегу из ада. Сейчас я тут: «${p.current?.ru ?: "рай"}».",
             "${num(w.steps(today))} ${stepsWord(w.steps(today))} today. Running from hell, now at “${p.current?.en ?: "paradise"}”.")
         Kind.WANTED -> tr("Меня разыскивают в аду.", "Hell wants me.")
         Kind.CHARTER -> tr("Ещё один страж позади.", "Another guardian behind me.")
@@ -93,7 +93,7 @@ object Card {
     private fun wanted(ctx: Context, p: Progress): Bitmap = leaf(ctx) { cv ->
         val heaven = p.done || p.part == Part.HEAVEN
         var y = M + 60
-        y = text(cv, if (heaven) tr("Лучший работник месяца", "Employee of the Month") else tr("Разыскивается", "Wanted"),
+        y = text(cv, if (heaven) tr("{Лучший работник|Лучшая работница} месяца", "Employee of the Month") else tr("Разыскивается", "Wanted"),
             font(ctx, R.font.ruslan_display), 86f, CINNABAR, y)
         y = picture(ctx, cv, wantedPic(Engine.posterLevel(p)), y + 30, 760f)
         text(cv, posterLine(p), font(ctx, R.font.old_standard_italic), 40f, INK, y + 30)
@@ -104,13 +104,13 @@ object Card {
         val s = Path.STAGES[i]
         var y = M + 60
         y = text(cv, tr("Грамота", "Charter"), font(ctx, R.font.ruslan_display), 86f, CINNABAR, y)
-        y = text(cv, tr("дана ${date(pass.day)}", "given on ${date(pass.day)}"), font(ctx, R.font.old_standard_italic), 34f, INK_SOFT, y + 4)
+        y = text(cv, tr("выдана ${date(pass.day)}", "given on ${date(pass.day)}"), font(ctx, R.font.old_standard_italic), 34f, INK_SOFT, y + 4)
         if (s.guardianPic >= 0) y = picture(ctx, cv, "g_${s.guardianPic}", y + 30, 600f)
         // the guardian is named as a heading, so the line never has to agree with «Злохвосты» or «Фурии»
         y = text(cv, s.guardian, font(ctx, R.font.ruslan_display), 48f, INK, y + 24)
-        val line = if (pass.bribed) tr("Взятка ветками принята, «${s.ru}» позади. {Беглец|Беглянка} {пропущен|пропущена} дальше.",
+        val line = if (pass.bribed) tr("Взятку ветками приняли. «${s.ru}» позади, {беглеца|беглянку} пропустили дальше.",
             "A bribe of branches accepted. The runaway is let on past “${s.en}”.")
-        else tr("Испытание пройдено честно, «${s.ru}» позади. {Беглец|Беглянка} {пропущен|пропущена} дальше.",
+        else tr("Испытание пройдено честно. «${s.ru}» позади, {беглеца|беглянку} пропустили дальше.",
             "The trial at “${s.en}” passed fairly. The runaway is let on.")
         y = text(cv, line, font(ctx, R.font.old_standard_regular), 40f, INK, y + 18)
         picture(ctx, cv, "it_seal", y + 20, 150f)

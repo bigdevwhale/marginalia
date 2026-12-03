@@ -65,14 +65,14 @@ fun SatchelScreen(store: Store, w: World, p: Progress, today: Long) {
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).statusBarsPadding().padding(horizontal = 34.dp)) {
         Gap(18.dp)
         Rubric(tr("Котомка", "The Satchel"))
-        Text(tr("Что при себе", "What {he|she} carries"), style = Type.title)
+        Text(tr("Что с собой", "What {he|she} carries"), style = Type.title)
         Gap(14.dp)
 
         val purse = Engine.purse(w, today)
         val streak = Engine.streak(w, today)
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             Stat("it_branch", num(purse), if (Lang.ru) plural(purse, "ветка", "ветки", "веток") else "branches", Modifier.weight(1f))
-            Stat("it_leaf", num(streak), tr("уроков подряд", "in a row"), Modifier.weight(1f))
+            Stat("it_leaf", num(streak), tr(plural(streak, "урок", "урока", "уроков") + " подряд", "in a row"), Modifier.weight(1f))
             Stat("it_indulgence", "${w.indulgences}/${Engine.MAX_INDULGENCES}", tr("индульгенции", "indulgences"), Modifier.weight(1f))
         }
         if (w.indulgences < Engine.MAX_INDULGENCES) {
@@ -100,7 +100,7 @@ fun SatchelScreen(store: Store, w: World, p: Progress, today: Long) {
                         0 -> tr("Художник {беглеца|беглянку} не видел.", "The artist never saw {him|her}.")
                         1 -> tr("Уже что-то похожее.", "Something like {him|her} already.")
                         2 -> tr("Почти {он|она}.", "Almost {him|her}.")
-                        else -> tr("{Он. Один в один.|Она. Одна в одну.}", "{Him|Her}, to the life.")
+                        else -> tr("{Он|Она}, один в один.", "{Him|Her}, to the life.")
                     },
                     style = Type.italic.copy(fontSize = 14.sp, textAlign = TextAlign.Center), modifier = Modifier.padding(top = 2.dp),
                 )
@@ -116,7 +116,7 @@ fun SatchelScreen(store: Store, w: World, p: Progress, today: Long) {
                 for (i in 0 until 7) {
                     Text("P", style = Type.title.copy(fontSize = 24.sp, color = if (i < left) Ink.cinnabar else Ink.paperEdge))
                 }
-                Text(if (left == 0) tr("лоб чист", "brow clean") else tr("уступ стирает одну", "a terrace erases one"), style = Type.small, modifier = Modifier.padding(start = 8.dp))
+                Text(if (left == 0) tr("лоб чист", "brow clean") else tr("каждый уступ стирает одну", "a terrace erases one"), style = Type.small, modifier = Modifier.padding(start = 8.dp))
             }
         }
 

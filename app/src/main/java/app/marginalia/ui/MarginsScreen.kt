@@ -105,7 +105,7 @@ fun DrollerySheet(w: World, id: String) {
             Text(if (day != null) d.name else "???", style = Type.title.copy(fontSize = 26.sp, textAlign = TextAlign.Center))
             Gap(6.dp)
             Text(d.hint, style = Type.body.copy(textAlign = TextAlign.Center))
-            Text(if (day != null) tr("Найдено ${date(day)}.", "Found on ${date(day)}.") else tr("Ещё не встречено.", "Not met yet."),
+            Text(if (day != null) tr("Найдено ${date(day)}.", "Found on ${date(day)}.") else tr("Пока не попадалось.", "Not met yet."),
                 style = Type.small, modifier = Modifier.padding(top = 4.dp))
             Gap(14.dp)
             Ribbon(tr("Закрыть", "Close"), color = Ink.lapis) { Ui.drollery = null }

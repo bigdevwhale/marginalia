@@ -72,7 +72,7 @@ class WalkService : Service() {
     private fun note(): Notification {
         val m = getSystemService(NotificationManager::class.java)
         if (m.getNotificationChannel(CHANNEL) == null) {
-            m.createNotificationChannel(NotificationChannel(CHANNEL, tr("Шаги в пути", "Steps on the road"), NotificationManager.IMPORTANCE_LOW))
+            m.createNotificationChannel(NotificationChannel(CHANNEL, tr("Счёт шагов", "Steps on the road"), NotificationManager.IMPORTANCE_LOW))
         }
         val s = app.store
         val w = s.now()

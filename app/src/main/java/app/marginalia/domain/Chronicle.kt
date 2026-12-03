@@ -29,12 +29,12 @@ object Chronicle {
                         d == today && !met -> ", день ещё идёт."
                         leaf -> " и {получил|получила} ветку с листочком."
                         met -> " и {получил|получила} ветку."
-                        d in w.covered -> "; день отпущен индульгенцией."
+                        d in w.covered -> "; день прощён индульгенцией."
                         steps == 0 -> "."
                         else -> ", но урок не {выполнил|выполнила}."
                     },
                 )
-                if (passed != null) append(if (passed.value.bribed) " Страж взял ветками." else " Страж {пропустил его|пропустил её}.")
+                if (passed != null) append(if (passed.value.bribed) " Страж взял взятку ветками." else " Страж {пропустил его|пропустил её}.")
             }
         } else buildString {
             append("${date(d)}, “${s.en}”. The runaway ")

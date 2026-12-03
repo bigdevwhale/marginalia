@@ -103,11 +103,11 @@ object Path {
 
     /** What the trial asks, in words, for the gate page. */
     fun trialText(t: Trial, quota: Int): String = when (t) {
-        is Trial.Day -> if (t.k == 1f) tr("Один день с выполненным уроком.", "One day with the lesson done.")
-        else tr("Один день: ${num(steps(quota, t.k))} шагов (урок ×${k(t.k)}).", "One day of ${num(steps(quota, t.k))} steps (lesson ×${k(t.k)}).")
-        is Trial.Streak -> if (t.k == 1f) tr("${t.n} ${daysWord(t.n)} подряд с выполненным уроком.", "${t.n} days in a row with the lesson done.")
-        else tr("${t.n} ${daysWord(t.n)} подряд по уроку ×${k(t.k)}.", "${t.n} days in a row of the lesson ×${k(t.k)}.")
-        Trial.Week -> tr("Семь уроков за семь дней подряд – в сумме.", "Seven lessons in seven days in a row, all told.")
+        is Trial.Day -> if (t.k == 1f) tr("Один раз выполнить урок.", "One day with the lesson done.")
+        else tr("Пройти за день ${num(steps(quota, t.k))} шагов (урок ×${k(t.k)}).", "One day of ${num(steps(quota, t.k))} steps (lesson ×${k(t.k)}).")
+        is Trial.Streak -> if (t.k == 1f) tr("Выполнять урок ${t.n} ${daysWord(t.n)} подряд.", "${t.n} days in a row with the lesson done.")
+        else tr("Выполнять урок ×${k(t.k)} ${t.n} ${daysWord(t.n)} подряд.", "${t.n} days in a row of the lesson ×${k(t.k)}.")
+        Trial.Week -> tr("За семь дней подряд набрать семь уроков в сумме.", "Seven lessons in seven days in a row, all told.")
         is Trial.Dawn -> tr("До семи утра пройти ${num(t.steps)} шагов.", "Walk ${num(t.steps)} steps before seven in the morning.")
         is Trial.Dusk -> tr("После девяти вечера пройти ${num(t.steps)} шагов.", "Walk ${num(t.steps)} steps after nine at night.")
         Trial.None -> ""

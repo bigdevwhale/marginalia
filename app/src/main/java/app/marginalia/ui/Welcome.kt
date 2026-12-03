@@ -75,10 +75,10 @@ fun Welcome(store: Store) {
                     Gap(16.dp)
                     Miniature("st_h0", Modifier.fillMaxWidth())
                     Gap(16.dp)
-                    Text(tr("В аду платят ветку в день. Вечно. Отсюда бегут – не наверх, к воротам, а вниз, через самое дно.",
+                    Text(tr("В аду за каждый день платят веткой. И так вечно. Бегут отсюда не наверх, к воротам, а вниз, через самое дно.",
                         "Hell pays a branch a day. Forever. People run from here – not up to the gates, but down, through the very bottom."), style = Type.body)
                     Gap(10.dp)
-                    Text(tr("Твои шаги ведут {беглеца|беглянку}. Около полугода пути при 15 000 шагов в день.",
+                    Text(tr("Твои шаги ведут {беглеца|беглянку}. Если ходить по 15 000 шагов в день, путь займёт около полугода.",
                         "Your steps lead the runaway. About half a year at 15,000 steps a day."), style = Type.italic)
                 }
                 1 -> {
@@ -101,13 +101,13 @@ fun Welcome(store: Store) {
                         }
                     }
                     Gap(12.dp)
-                    Text(tr("Можно поменять потом в настройках.", "You can change it later in settings."), style = Type.small)
+                    Text(tr("Потом это можно поменять в настройках.", "You can change it later in settings."), style = Type.small)
                 }
                 2 -> {
                     Rubric(tr("Дело", "The case file"))
                     Text(tr("За что тебя в ад?", "What were you sent down for?"), style = Type.title)
                     Gap(10.dp)
-                    Text(tr("В деле всё перепутают. Но одна строка в нём правдивая, и в самом конце её прочтут вслух.",
+                    Text(tr("В деле всё перепутают, но одна строка в нём будет правдой. В самом конце её прочтут вслух.",
                         "They'll muddle up the whole file. But one line in it is true, and at the very end it will be read out loud."), style = Type.small)
                     Gap(14.dp)
                     val options = store.story.crimes.drop(1).map { it.id to it.line.text.replaceFirstChar { c -> c.uppercase() } } +
@@ -124,9 +124,9 @@ fun Welcome(store: Store) {
                 }
                 3 -> {
                     Rubric(tr("Урок на день", "The daily lesson"))
-                    Text(tr("Сколько ты обычно ходишь?", "How much do you usually walk?"), style = Type.title)
+                    Text(tr("Сколько шагов ты обычно проходишь?", "How much do you usually walk?"), style = Type.title)
                     Gap(10.dp)
-                    Text(tr("За выполненный урок платят веткой. Дальше урок подстроится под тебя сам.",
+                    Text(tr("За каждый выполненный урок дают ветку. Потом урок сам подстроится под тебя.",
                         "A lesson done pays a branch. Later the lesson follows you on its own."), style = Type.small)
                     Gap(16.dp)
                     val options = listOf(5000, 8000, 12000, 15000, 20000)
@@ -154,7 +154,7 @@ fun Welcome(store: Store) {
                     Text(tr("Шаги считает сам телефон, даже когда приложение закрыто. Нужно разрешение на «физическую активность».",
                         "The phone counts the steps, even with the app closed. It needs the “physical activity” permission."), style = Type.body.copy(textAlign = TextAlign.Center))
                     Gap(10.dp)
-                    Text(tr("Часы и браслеты – в настройках, через Health Connect. Данные не покидают телефон.",
+                    Text(tr("Часы и браслеты можно подключить в настройках через Health Connect. Данные остаются в телефоне.",
                         "Watches and bands: in settings, via Health Connect. No data leaves the phone."), style = Type.small.copy(textAlign = TextAlign.Center))
                 }
             }

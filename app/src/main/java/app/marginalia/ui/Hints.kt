@@ -50,18 +50,18 @@ object Hints {
     }
 
     fun text(id: String): String = when (id) {
-        "path" -> tr("Твои шаги ведут {беглеца|беглянку} вперёд. Выполни урок дня – получишь ветку. Мимо стража пропустят за испытание или за взятку.",
+        "path" -> tr("Твои шаги ведут {беглеца|беглянку} вперёд. Выполни урок – получишь ветку. Страж пропустит, если пройдёшь испытание или дашь взятку.",
             "Your steps lead the runaway on. Do the day's lesson to earn a branch. A guardian lets you by for a trial passed or a bribe.")
-        "book" -> tr("Каждые несколько тысяч шагов открывается новая страница истории. Красная точка – ещё не прочитано.",
+        "book" -> tr("Каждые несколько тысяч шагов открывается новая страница. Красная точка – страница ещё не прочитана.",
             "Every few thousand steps a new page of the story opens. A red dot means unread.")
-        "margins" -> tr("Дролери – чудища с полей рукописей. Одни сидят на полях глав, другие приходят за особые прогулки. Нажми на тень – узнаешь, за какую.",
+        "margins" -> tr("Дролери – чудища с полей старых рукописей. Одни сидят на полях глав, другие приходят за особые прогулки. Нажми на тень – узнаешь, за какую.",
             "Drolleries are the odd beasts of manuscript margins. Some sit in the margins of chapters, others come for special walks. Tap a shadow to see which.")
-        "satchel" -> tr("Ветки идут на взятки стражам и на индульгенции. Индульгенция сама прощает пропущенный день, и серия не прерывается.",
+        "satchel" -> tr("Ветки можно отдать стражу как взятку или потратить на индульгенцию. Индульгенция сама прощает пропущенный день, и уроки подряд не прерываются.",
             "Branches pay guardians' bribes and indulgences. An indulgence forgives a missed day by itself, so the run goes on.")
-        "map" -> tr("Весь путь: ад, Чистилище и рай. Красным обведено место, где ты сейчас.",
+        "map" -> tr("Весь путь: ад, чистилище и рай. Красным обведено место, где ты сейчас.",
             "The whole road: hell, purgatory and paradise. Where you are now is ringed in red.")
         "read" -> tr("Листай страницы пальцем влево и вправо.", "Swipe left and right to turn the pages.")
-        "settings" -> tr("Если шаги теряются, сними с приложения ограничения батареи. Часы и браслеты подключаются через Health Connect.",
+        "settings" -> tr("Если шаги теряются, отключи для приложения экономию батареи. Часы и браслеты подключаются через Health Connect.",
             "If steps go missing, lift the app's battery limits. Watches and bands connect through Health Connect.")
         else -> ""
     }

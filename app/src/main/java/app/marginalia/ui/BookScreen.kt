@@ -108,7 +108,7 @@ fun BookScreen(w: World, p: Progress, pages: List<Page>) {
         }
         item {
             if (p.stage < Path.STAGES.size) Text(
-                tr("Дальше страницы пишут ноги.", "Feet write the pages further on."),
+                tr("Следующие страницы откроются в пути.", "Feet write the pages further on."),
                 style = Type.italic, modifier = Modifier.fillMaxWidth().padding(top = 6.dp, bottom = 30.dp), textAlign = TextAlign.Center,
             )
         }
@@ -142,7 +142,7 @@ fun Reader(store: Store, pages: List<Page>) {
                     Initialled(page.text, style = Type.body.copy(fontSize = 19.sp, lineHeight = 28.sp))
                     Gap(24.dp)
                     if (i == pages.lastIndex) {
-                        Text(tr("Продолжение – в пути.", "To be continued on the road."), style = Type.italic.copy(textAlign = TextAlign.Center), modifier = Modifier.fillMaxWidth())
+                        Text(tr("Продолжение следует.", "To be continued on the road."), style = Type.italic.copy(textAlign = TextAlign.Center), modifier = Modifier.fillMaxWidth())
                     }
                     Gap(30.dp)
                 }

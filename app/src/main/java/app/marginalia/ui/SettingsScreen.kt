@@ -114,7 +114,7 @@ fun SettingsScreen(store: Store, w: World) {
                         val hcOn = hcAllowed && s.healthFrom >= 0
                         Item("Health Connect",
                             when {
-                                hcOn -> tr("часы и браслеты считаются", "watches and bands count")
+                                hcOn -> tr("часы и браслеты подключены", "watches and bands count")
                                 app.health.available -> tr("для часов и браслетов", "for watches and bands")
                                 app.health.installable -> tr("нужно обновить", "needs an update")
                                 else -> tr("недоступен", "not available")
@@ -131,7 +131,7 @@ fun SettingsScreen(store: Store, w: World) {
                         }
                     }
                 }
-                Link(tr("шаги теряются? снять ограничения батареи", "steps lost? lift battery limits")) {
+                Link(tr("шаги теряются? отключи экономию батареи", "steps lost? lift battery limits")) {
                     runCatching { ctx.startActivity(Intent(AndroidSettings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:" + ctx.packageName))) }
                 }
 
@@ -147,14 +147,14 @@ fun SettingsScreen(store: Store, w: World) {
                         val tags = listOf("", "ru", "en")
                         Choice(listOf(tr("Системный", "System"), "Русский", "English"), tags.indexOf(currentLanguage()).coerceAtLeast(0)) { i -> setLanguage(tags[i]) }
                         Divider()
-                        Toggle(tr("Новые страницы", "New pages"), tr("уведомление, когда открылась страница", "a note when a page opens"), s.notify) { v ->
+                        Toggle(tr("Новые страницы", "New pages"), tr("уведомление о новой странице", "a note when a page opens"), s.notify) { v ->
                             store.settings { it.copy(notify = v) }
                             if (v && Build.VERSION.SDK_INT >= 33) notes.launch(Manifest.permission.POST_NOTIFICATIONS)
                         }
                     }
                 }
 
-                Section(tr("Запас", "Backup"))
+                Section(tr("Резервная копия", "Backup"))
                 Text(tr("Весь путь – один файл. Сохрани его перед сменой телефона.", "The whole road is one file. Save it before changing phones."), style = Type.small)
                 Gap(8.dp)
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -178,7 +178,7 @@ fun SettingsScreen(store: Store, w: World) {
                     }
                 }
                 Gap(14.dp)
-                Text(tr("Шаги не покидают телефон. Ни рекламы, ни учётных записей.", "Steps never leave the phone. No ads, no accounts."), style = Type.small)
+                Text(tr("Шаги не покидают телефон. Ни рекламы, ни регистрации.", "Steps never leave the phone. No ads, no accounts."), style = Type.small)
                 Row(horizontalArrangement = Arrangement.spacedBy(18.dp)) {
                     Link(tr("конфиденциальность", "privacy")) {
                         runCatching { ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/bigdevwhale/marginalia/blob/main/PRIVACY.md"))) }

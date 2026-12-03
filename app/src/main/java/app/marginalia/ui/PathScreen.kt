@@ -130,7 +130,7 @@ private fun Today(w: World, today: Long) {
                 Column(Modifier.weight(1f)) {
                     Rubric(tr("Сегодня", "Today"))
                     Text(num(steps), style = Type.big)
-                    Text(tr("урок – ${num(q)}", "lesson: ${num(q)}"), style = Type.small)
+                    Text(tr("урок: ${num(q)}", "lesson: ${num(q)}"), style = Type.small)
                 }
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
                     Pic(if (leaf) "it_leaf" else "it_branch", Modifier.size(60.dp), alpha = if (done) 1f else 0.3f)
@@ -138,7 +138,7 @@ private fun Today(w: World, today: Long) {
                         when {
                             leaf -> tr("с листочком", "in leaf")
                             done -> tr("ветка твоя", "branch earned")
-                            else -> tr("ещё ${num(q - steps)}", "${num(q - steps)} to go")
+                            else -> tr("осталось ${num(q - steps)}", "${num(q - steps)} to go")
                         },
                         style = Type.small.copy(fontSize = 13.sp, textAlign = TextAlign.Center),
                     )
@@ -210,7 +210,7 @@ private fun Finished(w: World, p: Progress) {
     Row(verticalAlignment = Alignment.CenterVertically) {
         Pic("it_gold", Modifier.size(80.dp))
         Text(
-            tr("{Беглец дошёл|Беглянка дошла}. Весь путь – ${num(p.walked)} шагов" + (p.finished?.let { ", ${(it - w.start + 1)} ${daysWord((it - w.start + 1).toInt())}" } ?: "") + ".",
+            tr("{Беглец дошёл|Беглянка дошла}. Весь путь: ${num(p.walked)} шагов" + (p.finished?.let { ", ${(it - w.start + 1)} ${daysWord((it - w.start + 1).toInt())}" } ?: "") + ".",
                 "The runaway made it. The whole road: ${num(p.walked)} steps" + (p.finished?.let { ", ${(it - w.start + 1)} days" } ?: "") + "."),
             style = Type.body, modifier = Modifier.padding(start = 12.dp),
         )

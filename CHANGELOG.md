@@ -6,6 +6,13 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.0.1] - 2026-12-03
+
+### Changed
+- The Russian text of the whole app was edited for natural wording: all 189 pages of the story, the guardians, the sins, the hints, the settings, the postcards and the chronicle. A missing she/he mark in Purgatory was fixed.
+
+<!-- tg skip -->
+
 ## [1.0.0] - 2026-12-03
 
 First release.
