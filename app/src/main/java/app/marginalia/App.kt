@@ -8,9 +8,15 @@ import app.marginalia.domain.Lang
 import app.marginalia.work.HealthSteps
 import app.marginalia.work.StepSensor
 import app.marginalia.work.StepWorker
+import app.marginalia.work.StepsWidget
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.map
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import java.time.LocalDate
 
 class App : Application() {
@@ -25,6 +31,13 @@ class App : Application() {
         Lang.ru = resources.configuration.locales[0].language == "ru"
         store = Store(this, scope)
         if (!BuildConfig.DEMO) StepWorker.schedule(this)
+        // the home-screen widget follows the day's steps (#1), at most every few seconds
+        scope.launch {
+            store.world.map { w -> Triple(w.start, w.steps(store.today()), w.bribes.size) }.distinctUntilChanged().collect {
+                withContext(Dispatchers.Default) { StepsWidget.refresh(this@App) }
+                delay(5_000)
+            }
+        }
     }
 
     /** A reading of the phone's counter into the days. */

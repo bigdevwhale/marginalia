@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Marginalia</string>
+    <string name="widget_name">Steps today</string>
+    <string name="widget_about">Steps walked today against the lesson, and the way to the next guardian</string>
 </resources>

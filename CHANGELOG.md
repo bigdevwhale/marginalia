@@ -6,6 +6,16 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.1.0] - 2026-12-04
+
+### Added
+- **A widget for the home screen (#1, #3).** «Steps today»: a leaf of parchment with the miniature of where the runaway is, today's steps of the day's lesson, an ink line that turns gold once the lesson is done, and how far it is to the next guardian. It is 4×2 by default and can be resized; a low one keeps the number and the line. It follows the steps as they come; a tap opens the book.
+
+<!-- tg
+Появился виджет «Шаги за сегодня» для рабочего стола: пергамент с миниатюрой места, шаги из урока дня и путь до стража
+Размер можно менять – в низком виджете остаются число и полоса
+-->
+
 ## [1.0.1] - 2026-12-03
 
 ### Changed

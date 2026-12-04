@@ -1,5 +1,6 @@
 package app.marginalia
 
+import app.marginalia.work.StepsWidget
 import android.content.Intent
 import android.os.Bundle
 import androidx.activity.SystemBarStyle
@@ -53,6 +54,12 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun handle(intent: Intent?) {
+        // debug builds: the widget's picture to a file, for a look and for the preview (--es widgetshot 250x110)
+        if (BuildConfig.DEBUG) intent?.getIntExtra("addsteps", 0)?.takeIf { it > 0 }?.let { store.addSteps(it) }
+        if (BuildConfig.DEBUG) intent?.getStringExtra("widgetshot")?.split('x')?.let { (w, h) ->
+            val bmp = StepsWidget.picture(this, w.toInt(), h.toInt()).first
+            java.io.File(getExternalFilesDir(null), "widget_${w}x$h.png").outputStream().use { bmp.compress(android.graphics.Bitmap.CompressFormat.PNG, 100, it) }
+        }
         val what = intent?.getStringExtra("open") ?: return
         intent.removeExtra("open")
         if (BuildConfig.DEMO) lifecycleScope.launch { openDemo(what) }
