@@ -9,7 +9,8 @@ import kotlin.math.min
  * The rules come from Lipovka, where they were worn in on real phones:
  * - the counter starts again from zero only after a reboot; a smaller value without one is a glitch and brings nothing;
  * - no reading brings more steps than could be walked since the last one (4 a second, plus room for a late batch);
- * - a long gap between readings is spread over the hours (and days) it covers;
+ * - a long gap between readings is spread over the hours (and days) it covers, but not over the small hours: a band's
+ *   record for the whole morning would otherwise put steps at four in the morning and wake the rooster (#4);
  * - Health Connect records are read raw: band apps rewrite the same steps on every sync, so overlaps inside one app
  *   are dropped, and different apps aren't added up – the day takes the one that counted most.
  */
@@ -17,6 +18,9 @@ object Steps {
     const val MAX_PER_DAY = 70_000
     const val MAX_PER_SECOND = 4
     const val LATE_STEPS = 1_000
+    /** A gap longer than this is not taken as walked evenly through the small hours, before [DAWN]. */
+    const val QUIET_GAP = 2 * 3600_000L
+    const val DAWN = 6
 
     fun delta(lastValue: Long, lastAt: Long, value: Long, at: Long, bootAt: Long): Long {
         val d = when {
@@ -40,16 +44,27 @@ object Steps {
             out.getOrPut(t.toLocalDate().toEpochDay()) { IntArray(24) }[t.hour] += min(steps, MAX_PER_DAY.toLong()).toInt()
             return out
         }
-        val span = (to - a).toDouble()
-        var given = 0L
+        // the hours the gap covers, each weighed by its length; the small hours weigh nothing in a long gap
+        class Bit(val day: Long, val hour: Int, val ms: Long)
+        val bits = mutableListOf<Bit>()
         var t = a
         while (t < to) {
             val z = Instant.ofEpochMilli(t).atZone(zone)
             val next = minOf(to, z.withMinute(0).withSecond(0).withNano(0).plusHours(1).toInstant().toEpochMilli())
-            val share = if (next >= to) steps - given else (steps * ((next - t) / span)).toLong()
-            if (share > 0) out.getOrPut(z.toLocalDate().toEpochDay()) { IntArray(24) }[z.hour] += share.toInt()
-            given += share
+            bits += Bit(z.toLocalDate().toEpochDay(), z.hour, next - t)
             t = next
+        }
+        val long = to - a > QUIET_GAP
+        fun weight(b: Bit) = if (long && b.hour < DAWN) 0L else b.ms
+        val total = bits.sumOf { weight(it) }
+        val w: (Bit) -> Long = if (total > 0) ::weight else { b -> b.ms }
+        val span = (if (total > 0) total else bits.sumOf { it.ms }).toDouble()
+        var given = 0L
+        val last = bits.indexOfLast { w(it) > 0 }
+        bits.forEachIndexed { i, b ->
+            val share = if (i == last) steps - given else (steps * (w(b) / span)).toLong()
+            if (share > 0) out.getOrPut(b.day) { IntArray(24) }[b.hour] += share.toInt()
+            given += share
         }
         // no day can hold more than a person can walk
         for ((_, h) in out) {

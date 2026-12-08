@@ -124,13 +124,49 @@ class EngineTest {
         assertEquals(1_240L, Steps.delta(10_000, t0, 60_000, t0 + 60_000, 0))
     }
 
-    @Test fun `a long gap is spread over the days it covers`() {
+    @Test fun `a long gap is spread over the days it covers, but not over the small hours`() {
         val zone = java.time.ZoneOffset.UTC
-        val from = java.time.LocalDate.of(2026, 12, 1).atTime(22, 0).toInstant(zone).toEpochMilli()
-        val to = from + 4 * 3_600_000L
-        val m = Steps.spread(4_000, from, to, zone)
+        val from = java.time.LocalDate.of(2026, 12, 1).atTime(20, 0).toInstant(zone).toEpochMilli()
+        val to = from + 12 * 3_600_000L
+        val m = Steps.spread(3_000, from, to, zone)
         assertEquals(2, m.size)
         assertEquals(2_000, m.values.first().sum())
-        assertEquals(4_000, m.values.sumOf { it.sum() })
+        assertEquals(3_000, m.values.sumOf { it.sum() })
+        assertEquals(0, m.values.last().take(Steps.DAWN).sum())
+    }
+
+    @Test fun `a band's morning record doesn't wake the rooster (#4)`() {
+        val zone = java.time.ZoneOffset.UTC
+        val day = java.time.LocalDate.of(2026, 12, 5)
+        val midnight = day.atStartOfDay(zone).toInstant().toEpochMilli()
+        val noon = midnight + 12 * 3_600_000L
+        val h = Steps.healthDays(listOf(Steps.Span("band", midnight, noon, 6_000)), zone).getValue(day.toEpochDay())
+        assertEquals(6_000, h.sum())
+        assertEquals(0, h.take(Steps.DAWN).sum())
+        // a gap that lies wholly in the night is still the night's
+        val n = Steps.spread(900, midnight + 3_600_000L, midnight + 4 * 3_600_000L, zone).getValue(day.toEpochDay())
+        assertEquals(900, n.take(Steps.DAWN).sum())
+        // a short gap at night is believed
+        val s = Steps.spread(2_400, midnight + 4 * 3_600_000L, midnight + 5 * 3_600_000L + 30 * 60_000L, zone).getValue(day.toEpochDay())
+        assertEquals(2_400, s.take(Steps.DAWN).sum())
+    }
+
+    @Test fun `the lesson set by hand stands from today, never taking a done lesson back (#5)`() {
+        var w = fresh()
+        for (d in start until start + 7) w = w.walk(d, 10_000)
+        val today = start + 7
+        w = Engine.tick(w, today)
+        assertEquals(9_000, Engine.quota(w, today))
+        w = Engine.setQuota(w, 5_000, today)
+        assertEquals(5_000, Engine.quota(w, today))
+        assertEquals(5_000, Engine.quota(Engine.tick(w, today + 1), today + 1))
+        // back to following the week
+        w = Engine.setQuota(w, 0, today)
+        assertEquals(9_000, Engine.quota(w, today))
+        // today's 9 000 walked: 15 000 by hand waits for tomorrow
+        w = w.walk(today, 9_500)
+        w = Engine.setQuota(w, 15_000, today)
+        assertEquals(9_000, Engine.quota(w, today))
+        assertEquals(15_000, Engine.quota(Engine.tick(w, today + 1), today + 1))
     }
 }

@@ -46,7 +46,9 @@ import app.marginalia.BuildConfig
 import app.marginalia.app
 import app.marginalia.currentLanguage
 import app.marginalia.data.Store
+import app.marginalia.domain.Engine
 import app.marginalia.domain.World
+import app.marginalia.domain.num
 import app.marginalia.domain.tr
 import app.marginalia.setLanguage
 import app.marginalia.ui.kit.Gap
@@ -129,6 +131,15 @@ fun SettingsScreen(store: Store, w: World) {
                         Toggle(tr("Считать в фоне", "Count in the background"), tr("тихое уведомление, пока приложение закрыто", "a quiet notification while closed"), s.background) { v ->
                             store.settings { it.copy(background = v) }
                         }
+                        Divider()
+                        // the daily lesson by hand (#5): it follows the week by itself unless a number is picked
+                        val q = Engine.quota(w, LocalDate.now().toEpochDay())
+                        Item(tr("Урок на день", "The daily lesson"),
+                            if (s.fixedQuota > 0) tr("всегда ${num(s.fixedQuota)} шагов", "always ${num(s.fixedQuota)} steps")
+                            else tr("подстраивается под прошлую неделю, сегодня ${num(q)}", "follows the week before, ${num(q)} today"))
+                        Gap(8.dp)
+                        val quotas = listOf(0, 5000, 8000, 12000, 15000)
+                        Choice(quotas.map { if (it == 0) tr("Сам", "Auto") else num(it) }, quotas.indexOf(s.fixedQuota).coerceAtLeast(0)) { i -> store.setQuota(quotas[i]) }
                     }
                 }
                 Link(tr("шаги теряются? отключи экономию батареи", "steps lost? lift battery limits")) {

@@ -64,6 +64,7 @@ class MainActivity : AppCompatActivity() {
         intent.removeExtra("open")
         if (BuildConfig.DEMO) lifecycleScope.launch { openDemo(what) }
         else if (what == "book" && store.now().settings.onboarded) { Ui.reset(); Ui.tab = Tab.BOOK }
+        else if (what.startsWith("drollery:") && store.now().settings.onboarded) { Ui.reset(); Ui.tab = Tab.MARGINS; Ui.drollery = what.substringAfter(':') }
     }
 
     /**
@@ -95,7 +96,7 @@ class MainActivity : AppCompatActivity() {
                 store.settings { it.copy(female = what.startsWith("she")) }
                 if (arg.isNotEmpty()) openDemo(arg)
             }
-            "drollery" -> { Ui.tab = Tab.MARGINS; Ui.drollery = store.now().found.keys.firstOrNull() ?: "d0" }
+            "drollery" -> { Ui.tab = Tab.MARGINS; Ui.drollery = arg.ifEmpty { store.now().found.keys.firstOrNull() ?: "d0" } }
             "postcard" -> {
                 Ui.postcard = Card.Kind.entries.firstOrNull { it.name.equals(arg, true) } ?: Card.Kind.DAY
                 if (arg == "file") {

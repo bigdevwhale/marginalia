@@ -26,6 +26,8 @@ data class World(
     val seen: Int = 0,
     /** Scenes already told of in a notification. */
     val told: Int = 0,
+    /** Drolleries already told of in a notification; null until the first check, which tells of none. */
+    val toldFound: Set<String>? = null,
     val counter: Counter = Counter(),
     val settings: Settings = Settings(),
 ) {
@@ -59,6 +61,8 @@ data class Settings(
     val onboarded: Boolean = false,
     /** The first lessons, before there is a week of walking to go by. */
     val firstQuota: Int = 8000,
+    /** The daily lesson set by hand in the settings (#5); 0 – it follows the week before. */
+    val fixedQuota: Int = 0,
     /** Health Connect is read as well as the phone, from this day; -1 = not used. */
     val healthFrom: Long = -1,
     /** Count with the screen off through a quiet notification. */

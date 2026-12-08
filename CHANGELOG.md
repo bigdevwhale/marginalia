@@ -6,6 +6,21 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.2.0] - 2026-12-08
+
+### Added
+- **The daily lesson by hand (#5).** Settings → Steps → «The daily lesson»: Auto (follows the week before, as it was), or 5,000, 8,000, 12,000, 15,000 steps. It applies from today, except that a lesson already done today is never taken back by a bigger one.
+- **A note when a drollery turns up** for a special walk, «In the margins: …»; a tap opens it (#4).
+
+### Fixed
+- The rooster for 2,000 steps before six was given on a day the person slept (#4). A watch's long record or a long gap between the counter's readings was spread evenly over the hours, the small hours too; now a gap longer than two hours puts nothing before six.
+
+<!-- tg
+В настройках можно задать урок на день вручную: 5, 8, 12 или 15 тысяч шагов – или оставить «Сам», как было.
+Петух с трубой больше не достаётся тем, кто в шесть утра спал: длинные записи браслета не размазываются на ночные часы.
+О найденной дролери теперь приходит уведомление.
+-->
+
 ## [1.1.0] - 2026-12-04
 
 ### Added

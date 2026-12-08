@@ -39,8 +39,10 @@ object Engine {
      * The lesson for day [d]: nine tenths of the median of the week before, in round hundreds of steps,
      * so it follows the person – walking more raises it, a slow week lowers it. Days with almost no steps
      * (the phone left at home) don't count; until three walked days there is the first lesson from the welcome.
+     * A lesson set by hand in the settings stands instead.
      */
     fun newQuota(w: World, d: Long): Int {
+        if (w.settings.fixedQuota > 0) return w.settings.fixedQuota
         val week = ((d - 7) until d).map { w.steps(it) }.filter { it >= 500 }.sorted()
         if (week.size < 3) return w.settings.firstQuota
         val median = if (week.size % 2 == 1) week[week.size / 2] else (week[week.size / 2 - 1] + week[week.size / 2]) / 2
@@ -48,6 +50,18 @@ object Engine {
     }
 
     fun met(w: World, d: Long) = w.steps(d) >= quota(w, d)
+
+    /**
+     * The lesson set by hand ([n] steps, or 0 to follow the week): from today on, except that a lesson already done
+     * today is never taken back by a bigger one.
+     */
+    fun setQuota(w: World, n: Int, today: Long): World {
+        val v = w.copy(settings = w.settings.copy(fixedQuota = n))
+        if (v.start < 0) return v
+        val now = newQuota(v.copy(quotas = v.quotas - today), today)
+        val keep = met(w, today) && now > quota(w, today)
+        return if (keep) v else tick(v.copy(quotas = v.quotas + (today to now)), today)
+    }
     fun leaf(w: World, d: Long) = w.steps(d) >= 2 * quota(w, d)
 
     /** Branches earned: one for each lesson done, one more for a double one (a branch with a leaf). */

@@ -110,6 +110,10 @@ class Store(private val ctx: Context, private val scope: CoroutineScope) {
     fun seen(n: Int) = update { if (n > it.seen) it.copy(seen = n) else it }
     fun hintSeen(id: String) = settings { if (id in it.hints) it else it.copy(hints = it.hints + id) }
 
+    fun setQuota(n: Int) = update { Engine.setQuota(it, n, today()) }
+
+    fun toldFound(ids: Set<String>) = update { it.copy(toldFound = ids) }
+
     fun told(n: Int) = update { if (n > it.told) it.copy(told = n) else it }
 
     /** Steps added by hand (debug and demo builds). */
