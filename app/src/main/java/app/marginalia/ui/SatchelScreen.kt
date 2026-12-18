@@ -104,6 +104,11 @@ fun SatchelScreen(store: Store, w: World, p: Progress, today: Long) {
                     },
                     style = Type.italic.copy(fontSize = 14.sp, textAlign = TextAlign.Center), modifier = Modifier.padding(top = 2.dp),
                 )
+                // when the next, better portrait comes: after the 3rd, 6th and 9th circle (#6)
+                if (!heaven && level < 3) Text(
+                    tr("Портрет станет похожее после ${listOf(3, 6, 9)[level]}-го круга.", "The portrait gets better after circle ${listOf(3, 6, 9)[level]}."),
+                    style = Type.small.copy(color = Ink.inkSoft, textAlign = TextAlign.Center), modifier = Modifier.padding(top = 4.dp),
+                )
             }
         }
 

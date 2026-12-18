@@ -6,6 +6,19 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.2.1] - 2026-12-18
+
+### Fixed
+- **An indulgence kept in reserve vanished (#6).** It was spent on any missed day of the past week, even an old one with another gap after it, which saved no run at all. Now it forgives a miss only when the day before it counts and forgiving it joins the run that goes on today; one bought for later waits for the next real miss.
+
+### Added
+- **When the portrait gets better (#6).** Under the wanted poster: «The portrait gets better after circle 3» (then 6 and 9).
+
+<!-- tg
+Индульгенция про запас больше не пропадает: она прощает только пропуск, который спасает текущую серию
+Под портретом в розыске видно, после какого круга он станет похожее
+-->
+
 ## [1.2.0] - 2026-12-08
 
 ### Added

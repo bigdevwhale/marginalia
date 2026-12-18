@@ -161,11 +161,13 @@ object Engine {
         val quotas = w.quotas.toMutableMap()
         for (d in maxOf(w.start, today - 60)..today) if (d !in quotas) { quotas[d] = newQuota(w.copy(quotas = quotas), d) }
         w = w.copy(quotas = quotas)
-        // an indulgence forgives a missed day, if there was a run worth keeping
+        // an indulgence forgives a missed day, if there was a run worth keeping and forgiving it saves the run that
+        // goes on today: an old miss with another gap after it saves nothing, so one kept in reserve isn't spent on it (#6)
         var ind = w.indulgences
         val covered = w.covered.toMutableSet()
+        fun ok(d: Long) = met(w, d) || d in covered
         for (d in maxOf(w.start + 1, today - 7) until today) {
-            if (ind > 0 && !met(w, d) && d !in covered && streak(w.copy(covered = covered), d - 1) >= 2) { covered += d; ind-- }
+            if (ind > 0 && !met(w, d) && d !in covered && ok(d - 1) && (d + 1 until today).all { ok(it) } && streak(w.copy(covered = covered), d - 1) >= 2) { covered += d; ind-- }
         }
         w = w.copy(indulgences = ind, covered = covered)
         val p = progress(w, today)

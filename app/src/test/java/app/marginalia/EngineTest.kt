@@ -105,6 +105,20 @@ class EngineTest {
         assertEquals(3, Engine.streak(w, start + 3))
     }
 
+    @Test fun `an indulgence kept in reserve isn't spent on an old miss that saves nothing`() {
+        // a run of two, then two lazy days, then the lessons again: the run is already broken twice
+        var w = fresh()
+        w = w.walk(start, 14_000).walk(start + 1, 14_000).walk(start + 2, 1_000).walk(start + 3, 1_000).walk(start + 4, 14_000)
+        // bought the next day, for later (#6)
+        w = Engine.buyIndulgence(w.walk(start + 5, 14_000), start + 5)!!.let { Engine.tick(it, start + 5) }
+        assertEquals(1, w.indulgences)
+        assertTrue(w.covered.isEmpty())
+        // and it does its work on the next missed day
+        w = w.walk(start + 6, 1_000).walk(start + 7, 14_000)
+        assertTrue(start + 6 in w.covered)
+        assertEquals(0, w.indulgences)
+    }
+
     @Test fun `dawn and dusk trials read the hours`() {
         var w = fresh()
         w = w.walk(start, 14_000, dawn = 1_600)
