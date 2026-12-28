@@ -2,6 +2,7 @@ package app.marginalia.data
 
 import app.marginalia.domain.Hero
 import android.content.Context
+import android.util.Log
 import app.marginalia.domain.Engine
 import app.marginalia.domain.Settings
 import app.marginalia.domain.Steps
@@ -14,34 +15,28 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
+import kotlinx.coroutines.withContext
 import kotlinx.serialization.json.Json
-import java.io.File
 import java.time.LocalDate
 import java.time.ZoneId
 
 /**
- * The whole journey is one small JSON document (road.json), written after every change.
- * A copy of the previous version is kept as road.bak in case a write is cut short.
+ * The whole journey is one small JSON document, written after every change; [RoadFiles] keeps it and its copies.
  */
 class Store(private val ctx: Context, private val scope: CoroutineScope) {
-    private val file = File(ctx.filesDir, "road.json")
-    private val bak = File(ctx.filesDir, "road.bak")
+    private val files = RoadFiles(ctx.filesDir, JSON)
+    private val found = files.load()
+    /** There was a road on this phone, and none of its copies can be read. */
+    val lost: Boolean = found.lost
+    private var saved: World? = null
     private val lock = Mutex()
-    private val _world = MutableStateFlow(load().also { Hero.female = it.settings.female; Hero.crime = it.settings.crime })
+    private val _world = MutableStateFlow(found.world.also { Hero.female = it.settings.female; Hero.crime = it.settings.crime })
     val world: StateFlow<World> = _world
 
     val story: Story by lazy { loadStory(ctx) }
 
     fun now() = _world.value
     fun today(): Long = LocalDate.now().toEpochDay()
-
-    private fun load(): World {
-        for (f in listOf(file, bak)) {
-            val w = runCatching { JSON.decodeFromString(World.serializer(), f.readText()) }.getOrNull()
-            if (w != null) return w
-        }
-        return World()
-    }
 
     /** Applies a change and saves it. */
     @Synchronized
@@ -51,15 +46,16 @@ class Store(private val ctx: Context, private val scope: CoroutineScope) {
         Hero.female = w.settings.female
         Hero.crime = w.settings.crime
         _world.value = w
-        scope.launch(Dispatchers.IO) { save(w) }
+        scope.launch { flush() }
     }
 
-    private suspend fun save(w: World) = lock.withLock {
-        val text = JSON.encodeToString(World.serializer(), w)
-        if (file.exists()) file.copyTo(bak, overwrite = true)
-        val tmp = File(ctx.filesDir, "road.tmp")
-        tmp.writeText(text)
-        if (!tmp.renameTo(file)) { file.writeText(text); tmp.delete() }
+    /** Writes down the latest road, unless it is written already; waits for it to reach the disk. */
+    suspend fun flush() = withContext(Dispatchers.IO) {
+        lock.withLock {
+            val w = _world.value
+            if (w !== saved) runCatching { files.save(w); saved = w }.onFailure { Log.w("Store", "save", it) }
+        }
+        Unit
     }
 
     fun replace(w: World) = update { w }
@@ -67,7 +63,7 @@ class Store(private val ctx: Context, private val scope: CoroutineScope) {
     fun export(): String = JSON.encodeToString(World.serializer(), _world.value)
 
     fun import(text: String): Boolean {
-        val w = runCatching { JSON.decodeFromString(World.serializer(), text) }.getOrNull() ?: return false
+        val w = parse(text) ?: return false
         replace(w); return true
     }
 
@@ -124,6 +120,10 @@ class Store(private val ctx: Context, private val scope: CoroutineScope) {
 
     companion object {
         val JSON = Json { ignoreUnknownKeys = true; encodeDefaults = false }
+
+        /** A saved road, or null for any other file: with unknown keys ignored, every JSON would pass for an empty road. */
+        fun parse(text: String): World? = runCatching { JSON.decodeFromString(World.serializer(), text) }.getOrNull()
+            ?.takeIf { it.start >= 0 && it.settings.onboarded }
 
         fun loadStory(ctx: Context): Story = runCatching {
             val am = ctx.assets

@@ -89,12 +89,7 @@ fun SettingsScreen(store: Store, w: World) {
         val ok = runCatching { ctx.contentResolver.openOutputStream(uri)?.use { it.write(store.export().toByteArray()) } }.isSuccess
         Toast.makeText(ctx, if (ok) tr("Путь сохранён", "The road is saved") else tr("Не получилось сохранить", "Couldn't save"), Toast.LENGTH_SHORT).show()
     }
-    val load = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
-        uri ?: return@rememberLauncherForActivityResult
-        val text = runCatching { ctx.contentResolver.openInputStream(uri)?.use { it.readBytes().decodeToString() } }.getOrNull()
-        val ok = text != null && store.import(text)
-        Toast.makeText(ctx, if (ok) tr("Путь восстановлен", "The road is restored") else tr("Это не файл пути", "That's not a road file"), Toast.LENGTH_SHORT).show()
-    }
+    val load = rememberRestore(store)
 
     PageBackground {
         Column(Modifier.fillMaxSize().statusBarsPadding().navigationBarsPadding()) {
@@ -170,7 +165,7 @@ fun SettingsScreen(store: Store, w: World) {
                 Gap(8.dp)
                 Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                     Ribbon(tr("Сохранить", "Save"), Modifier.weight(1f), color = Ink.lapis) { save.launch("marginalia-${LocalDate.now()}.json") }
-                    Ribbon(tr("Восстановить", "Restore"), Modifier.weight(1f), color = Ink.verdigris) { load.launch(arrayOf("application/json", "text/plain", "*/*")) }
+                    Ribbon(tr("Восстановить", "Restore"), Modifier.weight(1f), color = Ink.verdigris) { load() }
                 }
 
                 Section("StillCraft")
@@ -281,4 +276,17 @@ private fun Choice(options: List<String>, selected: Int, pick: (Int) -> Unit) {
             ) { Text(label, style = Type.small.copy(fontSize = 14.sp, color = if (on) Ink.paper else Ink.ink)) }
         }
     }
+}
+
+/** Picks a saved road file and walks on from it; from the settings, and from the welcome on a new phone. */
+@Composable
+fun rememberRestore(store: Store): () -> Unit {
+    val ctx = LocalContext.current
+    val pick = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+        uri ?: return@rememberLauncherForActivityResult
+        val text = runCatching { ctx.contentResolver.openInputStream(uri)?.use { it.readBytes().decodeToString() } }.getOrNull()
+        val ok = text != null && store.import(text)
+        Toast.makeText(ctx, if (ok) tr("Путь восстановлен", "The road is restored") else tr("Это не файл пути", "That's not a road file"), Toast.LENGTH_SHORT).show()
+    }
+    return { pick.launch(arrayOf("application/json", "text/plain", "*/*")) }
 }

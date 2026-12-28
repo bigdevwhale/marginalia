@@ -40,6 +40,7 @@ import app.marginalia.domain.num
 import app.marginalia.domain.tr
 import app.marginalia.ui.kit.Gap
 import app.marginalia.ui.kit.Ink
+import app.marginalia.ui.kit.Leaf
 import app.marginalia.ui.kit.Link
 import app.marginalia.ui.kit.Miniature
 import app.marginalia.ui.kit.Pic
@@ -59,6 +60,7 @@ fun Welcome(store: Store) {
     var crime by remember { mutableStateOf(store.now().settings.crime) }
     Hero.female = female
     fun begin() { store.begin((usual * 0.9 / 500).toInt() * 500, female, crime); Ui.welcome = false }
+    val restore = rememberRestore(store)
     val ask = rememberLauncherForActivityResult(ActivityResultContracts.RequestMultiplePermissions()) { begin() }
 
     Column(Modifier.fillMaxSize().statusBarsPadding().navigationBarsPadding().padding(horizontal = 34.dp)) {
@@ -73,6 +75,13 @@ fun Welcome(store: Store) {
                     Rubric(tr("Хождение по мукам", "Marginalia"))
                     Text(tr("Из ада бегут вниз", "Out of hell, you run down"), style = Type.title)
                     Gap(16.dp)
+                    if (store.lost) {
+                        Leaf(edge = Ink.cinnabar) {
+                            Text(tr("Записи о прежнем пути повреждены, прочесть их не удалось. Если есть сохранённый файл пути, дорогу можно продолжить с него.",
+                                "The record of your road is damaged and can't be read. If you saved a road file, you can walk on from it."), style = Type.small)
+                        }
+                        Gap(12.dp)
+                    }
                     Miniature("st_h0", Modifier.fillMaxWidth())
                     Gap(16.dp)
                     Text(tr("В аду за каждый день платят веткой. И так вечно. Бегут отсюда не наверх, к воротам, а вниз, через самое дно.",
@@ -80,6 +89,8 @@ fun Welcome(store: Store) {
                     Gap(10.dp)
                     Text(tr("Твои шаги ведут {беглеца|беглянку}. Если ходить по 15 000 шагов в день, путь займёт около полугода.",
                         "Your steps lead the runaway. About half a year at 15,000 steps a day."), style = Type.italic)
+                    Gap(10.dp)
+                    Link(tr("продолжить с сохранённого файла", "walk on from a saved file")) { restore() }
                 }
                 1 -> {
                     Rubric(tr("Герой", "The hero"))

@@ -6,6 +6,22 @@ line "<!-- tg", then 2-4 short lines in Russian for users (what is new, what is 
 then close it like any HTML comment. The release notes carry it, and the chat bot posts those lines.
 -->
 
+## [1.2.2] - 2026-12-28
+
+### Fixed
+- **The road could be lost and the game begin anew (#9).** A phone that died in the middle of a save could leave both the road and its copy empty. Now a new record takes the old one's place only once it is whole on the disk, and besides the fresh copy there is one for each of the last three days the game ran.
+- A damaged file no longer gets written over the good copy.
+- «Restore» took any JSON file for a road and emptied the game. Now it takes only a saved road.
+
+### Added
+- «Walk on from a saved file» on the very first screen. If no copy of the road can be read, the game says so, and the damaged file is put aside, not erased.
+
+<!-- tg
+Путь теперь не пропадёт, даже если телефон выключится посреди записи: игра хранит свежую копию и ещё по одной за последние три дня
+Продолжить с сохранённого файла можно прямо с первого экрана
+«Восстановить» больше не принимает чужие файлы
+-->
+
 ## [1.2.1] - 2026-12-18
 
 ### Fixed

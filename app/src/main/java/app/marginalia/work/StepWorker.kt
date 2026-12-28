@@ -39,6 +39,8 @@ class Power : BroadcastReceiver() {
                 val done = goAsync()
                 app.scope.launch {
                     withTimeoutOrNull(2_500) { app.sensor.read(2_000)?.let { app.reading(it) } }
+                    // the phone won't wait for a save going on by itself
+                    withTimeoutOrNull(2_000) { app.store.flush() }
                     done.finish()
                 }
             }
